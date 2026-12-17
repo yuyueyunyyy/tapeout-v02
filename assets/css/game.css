@@ -438,3 +438,7 @@ body .idle-warn-left{color:var(--accent);font-size:1.16em;font-weight:800;font-v
 @media (max-width:720px){
   body.in-game .toast{top:calc(118px + env(safe-area-inset-top))}
 }
+
+/* 人数 2/3/4 人：拉宽并禁止换行，手机/iPhone 下三个按钮都横排 */
+body .field .seg-control{align-self:stretch;width:100%;max-width:360px}
+body .field .seg-control .seg-btn{white-space:nowrap;min-width:0}

@@ -38,6 +38,8 @@
   var aiRunToken = 0;
   var SETUP_MODE = 'local';
   var SETUP_NET = 'online';
+  var LOCAL_SETUP_COUNT = 4;
+  var LOCAL_SETUP_TYPES = [false, false, false, false];
   var SETUP_JOIN = '';
   var SETUP_HOST_NAME = '';
   var SETUP_JOIN_NAME = '';
@@ -269,11 +271,11 @@
     return `<form id='setupForm' class='setup-card' novalidate>` +
       `<h2>开局设置</h2>` +
       `<fieldset class='field'><legend>人数</legend><div class='seg-control' role='group' aria-label='玩家人数'>` +
-        [2, 3, 4].map(function (n) { return `<button type='button' class='seg-btn${n === 4 ? ' is-active' : ''}' data-count-choice='${n}' aria-pressed='${n === 4}'>${n} 人</button>`; }).join('') +
+        [2, 3, 4].map(function (n) { return `<button type='button' class='seg-btn${n === LOCAL_SETUP_COUNT ? ' is-active' : ''}' data-count-choice='${n}' aria-pressed='${n === LOCAL_SETUP_COUNT}'>${n} 人</button>`; }).join('') +
       `</div></fieldset>` +
       `<fieldset class='field'><legend>玩家与对手</legend><div class='seat-list'>${rows}</div></fieldset>` +
       `<button type='submit' class='btn btn-primary btn-wide'>开始游戏</button>` +
-      `<p class='form-note setup-tip'>AI 会自动看牌与行动；至少保留 1 名真人。对局中可随时打开“规则速查”和“卡牌库”。</p>` +
+      `<p class='form-note setup-tip'>AI 会自动看牌与行动；切换人数或页签会保留真人/AI 开关，至少保留 1 名真人。对局中可随时打开“规则速查”和“卡牌库”。</p>` +
       `</form>`;
   }
   function renderSetup() {
@@ -298,8 +300,9 @@
   function bindSetup() {
     var form = rootEl.querySelector('#setupForm');
     if (!form) return;
-    var count = 4;
-    var types = [false, false, false, false];
+    // 2/3/4 人与本机/联机页签共用同一份真人/AI 开关；切人数不重置 AI
+    var count = LOCAL_SETUP_COUNT;
+    var types = LOCAL_SETUP_TYPES.slice();
     var countButtons = rootEl.querySelectorAll('[data-count-choice]');
     var typeButtons = form.querySelectorAll('[data-seat-kind]');
     function visibleHumanCount() {
@@ -339,8 +342,17 @@
         });
       }
     }
-    function applyCount(n) {
+    function applyCount(n, silent) {
       count = n;
+      // 缩到更少人数时，若可见席位全是 AI（真人被藏在更多人数里），自动把玩家 1 设为真人
+      var humans = 0;
+      for (var k = 0; k < count; k++) if (!types[k]) humans++;
+      if (humans === 0) {
+        types[0] = false;
+        if (!silent) toast('至少保留 1 名真人玩家，已自动把玩家 1 设为真人');
+      }
+      LOCAL_SETUP_COUNT = count;
+      LOCAL_SETUP_TYPES = types.slice();
       countButtons.forEach(function (b) {
         var on = Number(b.getAttribute('data-count-choice')) === n;
         b.classList.toggle('is-active', on);
@@ -361,13 +373,14 @@
         for (var k = 0; k < count; k++) if (!next[k]) humans++;
         if (humans === 0) { toast('至少保留 1 名真人玩家'); return; }
         types = next;
+        LOCAL_SETUP_TYPES = types.slice();
         applySeatUI();
       });
     });
     form.querySelectorAll('[data-seat-name]').forEach(function (input) {
       input.addEventListener('input', function () { input.setAttribute('data-auto', '0'); });
     });
-    applyCount(4);
+    applyCount(LOCAL_SETUP_COUNT, true);
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       if (visibleHumanCount() === 0) { toast('至少保留 1 名真人玩家'); return; }
@@ -1347,7 +1360,7 @@
           `<button type='button' class='seg-btn${online ? ' is-active' : ''}' data-net-mode='online' aria-pressed='${online}'>在线房间</button>` +
           `<button type='button' class='seg-btn${!online ? ' is-active' : ''}' data-net-mode='lan' aria-pressed='${!online}'>局域网房间</button>` +
         `</div>` +
-        `<p class='online-net-note'>${online ? '需要联网；任何设备都能当房主，线上使用请通过 GitHub Pages 打开。' : '免联网；由这台电脑运行本地站点，同一 Wi-Fi / 热点内的设备可直接加入。'}</p>` +
+        `<p class='online-net-note'>${online ? '需要联网；任何设备都能当房主，线上使用请通过 GitHub Pages 打开。' : '免联网；由这台设备运行本地站点，同一 Wi-Fi / 热点内的设备可直接加入。'}</p>` +
       `</div>` +
       (SETUP_JOIN ? `<div class='invite-banner'><div><b>收到房间邀请</b><span>房间码 <strong>${esc(SETUP_JOIN)}</strong></span></div><button type='button' class='btn btn-primary btn-sm' data-lobby-act='join-invite'>用邀请码加入</button></div>` : '') +
       `<div class='online-grid'>` +
@@ -1388,7 +1401,7 @@
     rootEl.innerHTML = `<section class='play-setup'>` +
       `<div class='page-head'><div class='page-head-copy'>` +
         `<h1>${online ? '联机房间' : '开始游戏'}</h1>` +
-        `<p class='lede'>${online ? '在线房间需要联网；局域网房间需电脑运行本地站点。支持扫码、房间码或直接加入。' : '2—4 人，本机轮流或与 AI 对战；单局定胜负。'}</p>` +
+        `<p class='lede'>${online ? '在线房间需要联网；局域网房间需一台设备运行本地站点。支持扫码、房间码或直接加入。' : '2—4 人，本机轮流或与 AI 对战；单局定胜负。'}</p>` +
       `</div><div class='page-actions'><a class='btn btn-outline-dark' href='rules.html'>查看规则书</a></div></div>` +
       `<div class='setup-mode-tabs' role='tablist' aria-label='游戏方式'>` +
         `<button type='button' class='setup-mode-tab${online ? '' : ' is-active'}' data-setup-mode='local' role='tab' aria-selected='${!online}'>本机 / AI</button>` +
