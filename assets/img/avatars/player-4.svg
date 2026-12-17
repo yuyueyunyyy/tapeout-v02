@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="四号位头像：橙红 · 签核">
+  <title>四号位头像：橙红 · 签核</title>
+  <defs>
+    <clipPath id="p4-tile"><rect width="256" height="256" rx="56"/></clipPath>
+    <linearGradient id="p4-bg" x1="30" y1="10" x2="226" y2="246" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFA47E"/>
+      <stop offset=".46" stop-color="#E85A36"/>
+      <stop offset="1" stop-color="#B43A1E"/>
+    </linearGradient>
+    <radialGradient id="p4-halo" cx=".5" cy=".42" r=".5">
+      <stop offset="0" stop-color="#FFF4EC" stop-opacity=".56"/>
+      <stop offset=".6" stop-color="#FFF4EC" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#FFF4EC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="p4-skin" x1="98" y1="64" x2="160" y2="172" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#C68B5F"/>
+      <stop offset=".52" stop-color="#AB7047"/>
+      <stop offset="1" stop-color="#8B5736"/>
+    </linearGradient>
+    <linearGradient id="p4-hair" x1="90" y1="24" x2="170" y2="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4A3A33"/>
+      <stop offset=".48" stop-color="#2C2320"/>
+      <stop offset="1" stop-color="#181310"/>
+    </linearGradient>
+    <linearGradient id="p4-hoodie" x1="128" y1="178" x2="128" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3D424F"/>
+      <stop offset=".55" stop-color="#282C36"/>
+      <stop offset="1" stop-color="#171A20"/>
+    </linearGradient>
+    <linearGradient id="p4-lining" x1="128" y1="156" x2="128" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFA379"/>
+      <stop offset="1" stop-color="#E85A36"/>
+    </linearGradient>
+    <linearGradient id="p4-cream" x1="128" y1="200" x2="128" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FDF6EA"/>
+      <stop offset="1" stop-color="#EFE0C6"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#p4-tile)">
+    <rect width="256" height="256" fill="url(#p4-bg)"/>
+    <circle cx="46" cy="32" r="88" fill="#FFFFFF" opacity=".16"/>
+    <circle cx="232" cy="240" r="96" fill="#8A2A12" opacity=".36"/>
+
+    <!-- 签核光晕放射线 -->
+    <g fill="none" stroke="#FFF3E8" stroke-opacity=".38" stroke-width="3" stroke-linecap="round">
+      <path d="M38 64 L50 72"/>
+      <path d="M30 100 L44 102"/>
+      <path d="M58 34 L66 46"/>
+      <path d="M94 20 L98 34"/>
+      <path d="M162 20 L158 34"/>
+      <path d="M198 34 L190 46"/>
+      <path d="M226 100 L212 102"/>
+      <path d="M218 64 L206 72"/>
+    </g>
+    <g fill="none" stroke="#FFF3E8" stroke-opacity=".9" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M30 206 L38 214 L50 200"/>
+    </g>
+    <circle cx="128" cy="114" r="104" fill="url(#p4-halo)"/>
+
+    <!-- 身体：深色连帽卫衣 -->
+    <path d="M20 256 C20 212 54 189 98 180 C110 176 118 186 128 186 C138 186 146 176 158 180 C202 189 236 212 236 256 Z" fill="url(#p4-hoodie)"/>
+    <path d="M20 256 C20 225 36 204 62 193 C46 214 40 234 40 256 Z" fill="#111318" opacity=".55"/>
+    <path d="M236 256 C236 225 220 204 194 193 C210 214 216 234 216 256 Z" fill="#111318" opacity=".55"/>
+    <path d="M60 202 C66 190 80 183 98 179" fill="none" stroke="#565C6B" stroke-opacity=".8" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M196 202 C190 190 176 183 158 179" fill="none" stroke="#565C6B" stroke-opacity=".8" stroke-width="3.2" stroke-linecap="round"/>
+
+    <!-- 兜帽与橙色内衬 -->
+    <path d="M84 190 C82 164 102 150 128 150 C154 150 174 164 172 190 C164 177 150 170 128 170 C106 170 92 177 84 190 Z" fill="#343946"/>
+    <path d="M94 185 C94 168 108 158 128 158 C148 158 162 168 162 185 C152 177 142 174 128 174 C114 174 104 177 94 185 Z" fill="url(#p4-lining)"/>
+
+    <!-- 颈部 -->
+    <path d="M111 150 H145 V184 C145 192 137 199 128 199 C119 199 111 192 111 184 Z" fill="#9C6441"/>
+    <ellipse cx="128" cy="173" rx="23" ry="12" fill="#7A4A2E" opacity=".66"/>
+
+    <!-- 后发：短卷发 -->
+    <g fill="url(#p4-hair)">
+      <ellipse cx="128" cy="72" rx="54" ry="38"/>
+      <circle cx="92" cy="70" r="24"/>
+      <circle cx="164" cy="70" r="24"/>
+      <circle cx="110" cy="50" r="24"/>
+      <circle cx="148" cy="50" r="24"/>
+      <circle cx="76" cy="94" r="17"/>
+      <circle cx="180" cy="94" r="17"/>
+    </g>
+
+    <!-- 耳朵 -->
+    <circle cx="75" cy="114" r="11" fill="#96603E"/>
+    <circle cx="181" cy="114" r="11" fill="#96603E"/>
+    <path d="M71 111 C73 116 76 119 79 120" fill="none" stroke="#73452A" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M185 111 C183 116 180 119 177 120" fill="none" stroke="#73452A" stroke-width="2.6" stroke-linecap="round"/>
+
+    <!-- 脸 -->
+    <path d="M128 54 C159 54 181 76 181 108 C181 140 161 169 128 169 C95 169 75 140 75 108 C75 76 97 54 128 54 Z" fill="url(#p4-skin)"/>
+    <path d="M102 160 C110 169 146 169 154 160 C149 170 140 175 128 175 C116 175 107 170 102 160 Z" fill="#714327" opacity=".55"/>
+
+    <!-- 腮红 -->
+    <ellipse cx="92" cy="137" rx="10" ry="6" fill="#E07C55" opacity=".34"/>
+    <ellipse cx="164" cy="137" rx="10" ry="6" fill="#E07C55" opacity=".34"/>
+
+    <!-- 前发：额前卷发与发际线 -->
+    <g fill="url(#p4-hair)">
+      <path d="M78 98 C76 80 92 56 128 54 C164 56 180 80 178 98 C168 86 154 82 142 84 C134 78 122 78 114 84 C102 82 88 86 78 98 Z"/>
+      <circle cx="100" cy="70" r="16"/>
+      <circle cx="126" cy="62" r="17"/>
+      <circle cx="152" cy="70" r="16"/>
+      <circle cx="80" cy="90" r="13"/>
+      <circle cx="176" cy="90" r="13"/>
+      <path d="M77 96 C75 106 76 116 81 125 L88 121 C84 113 83 105 85 99 Z"/>
+      <path d="M179 96 C181 106 180 116 175 125 L168 121 C172 113 173 105 171 99 Z"/>
+    </g>
+    <g fill="none" stroke="#5A473E" stroke-opacity=".85" stroke-width="3.4" stroke-linecap="round">
+      <path d="M96 62 C104 54 114 51 124 52"/>
+      <path d="M136 50 C146 51 154 56 160 64"/>
+      <path d="M78 84 C82 79 88 76 94 75"/>
+      <path d="M164 76 C170 77 175 81 178 86"/>
+    </g>
+
+    <!-- 眉毛 -->
+    <path d="M93 99 C102 94 113 94 122 98" fill="none" stroke="#241B17" stroke-width="5" stroke-linecap="round"/>
+    <path d="M134 98 C143 94 154 94 163 99" fill="none" stroke="#241B17" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- 眼睛 -->
+    <ellipse cx="107" cy="114" rx="4.8" ry="5.4" fill="#211914"/>
+    <circle cx="108.8" cy="112.2" r="1.8" fill="#FFF6EC"/>
+    <ellipse cx="149" cy="114" rx="4.8" ry="5.4" fill="#211914"/>
+    <circle cx="150.8" cy="112.2" r="1.8" fill="#FFF6EC"/>
+
+    <!-- 鼻子与嘴 -->
+    <path d="M128 124 C131.5 130 133 133 128 135.5" fill="none" stroke="#74462C" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M115 144 C121 153 135 153 141 144" fill="none" stroke="#5C3122" stroke-width="4.4" stroke-linecap="round"/>
+
+    <!-- 帽绳 -->
+    <path d="M116 188 C115 204 113 218 111 230" fill="none" stroke="#F8EDDC" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M140 188 C141 204 143 218 145 230" fill="none" stroke="#F8EDDC" stroke-width="4.2" stroke-linecap="round"/>
+    <circle cx="110.5" cy="232" r="3.6" fill="#FFB38F"/>
+    <circle cx="145.5" cy="232" r="3.6" fill="#FFB38F"/>
+
+    <!-- 胸前签核章 -->
+    <circle cx="182" cy="224" r="12.5" fill="url(#p4-cream)"/>
+    <circle cx="182" cy="224" r="8.4" fill="none" stroke="#E85A36" stroke-width="2.2"/>
+    <path d="M178 224 L181 227 L186.5 220.5" fill="none" stroke="#E85A36" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- 右上角身份徽记：签核绶带章 -->
+    <g transform="translate(-4 4)">
+      <circle cx="198" cy="58" r="19" fill="#FFFFFF" fill-opacity=".22" stroke="#FFFFFF" stroke-opacity=".56" stroke-width="2.5"/>
+      <path d="M191 59 L189 72 L198 67 L207 72 L205 59 Z" fill="#FFF9F2" opacity=".92"/>
+      <circle cx="198" cy="53" r="7.6" fill="#FFF9F2"/>
+      <path d="M194.2 53 L197 56 L202.4 49.8" fill="none" stroke="#E85A36" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- 内描边与高光 -->
+    <rect x="1.75" y="1.75" width="252.5" height="252.5" rx="54.5" fill="none" stroke="#FFFFFF" stroke-opacity=".46" stroke-width="3.5"/>
+    <path d="M14 96 C14 50 46 14 96 14" fill="none" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>

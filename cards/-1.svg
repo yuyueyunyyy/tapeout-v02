@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="880" viewBox="0 0 630 880" role="img" aria-label="流片前夜 · 风险敞口：工段 彩蛋，序号 -1，竢实扬华">
+  <defs>
+    <clipPath id="card-clip"><rect x="0" y="0" width="630" height="880" rx="44"/></clipPath>
+  </defs>
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="630" height="880" fill="#F2F2F7"/>
+    <!-- 顶部：工段（左上） + 能力（右上，仅能力牌） -->
+    <rect data-box="stage" x="40" y="36" width="126.0" height="38" rx="19.0" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/><circle cx="61.5" cy="55.0" r="4.5" fill="#1D4E89"/><text data-role="stage-kicker" x="74" y="60.3" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="1">工段</text><text data-role="stage-value" x="111" y="61.7" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="600" fill="#1C1C1E" letter-spacing="0.5">彩蛋</text>
+    
+    <!-- 序号 / 风险值 -->
+    <text data-role="num" x="35" y="216" font-family="'SF Pro Display', 'SF Pro Rounded', 'SF Pro Text', '-apple-system', 'Segoe UI', 'Helvetica Neue', 'Arial', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="154" font-weight="700" letter-spacing="-3" fill="#123563">-1</text>
+    <!-- 图案区 -->
+    <rect data-box="tile" x="40" y="238" width="550" height="274" rx="34" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.06" stroke-width="1.5"/>
+    <g data-role="art" transform="translate(40 238)">
+      <circle cx="275" cy="137" r="104" fill="#E8EEF8"/>
+  <circle cx="275" cy="137" r="99" fill="none" stroke="#D9A441" stroke-width="3" stroke-opacity="0.9"/>
+  <!-- 圆拱（上端藏在门楣后，露出拱肩） -->
+  <path d="M202 216 V180 A73 73 0 0 1 348 180 V216 Z" fill="#E8EEF8" stroke="#1C1C1E" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M275.0 147.0 L278.4 155.3 L287.4 156.0 L280.6 161.8 L282.6 170.5 L275.0 165.8 L267.4 170.5 L269.4 161.8 L262.6 156.0 L271.6 155.3 Z" fill="#D9A441" stroke="#D9A441" stroke-width="2.5" stroke-linejoin="round"/>
+  <text x="275" y="197" text-anchor="middle" font-family="'SF Pro Display', 'SF Pro Rounded', 'SF Pro Text', '-apple-system', 'Segoe UI', 'Helvetica Neue', 'Arial', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="800" fill="#123563" letter-spacing="1.5" data-role="art-year">1896</text>
+  <!-- 屋顶飞檐 -->
+  <path d="M150 94 C154 68 180 54 212 52 H338 C370 54 396 68 400 94 Z" fill="#1D4E89" stroke="#1C1C1E" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M150 93 C141 92 135 85 134 77 M400 93 C409 92 415 85 416 77" fill="none" stroke="#1C1C1E" stroke-width="7" stroke-linecap="round"/>
+  <path d="M214 61 H336" stroke="#D9A441" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- 屋脊星徽（校徽意象） -->
+  <circle cx="275" cy="64" r="15" fill="#D9A441" stroke="#1C1C1E" stroke-width="5.5"/>
+  <path d="M275.0 56.5 L277.2 61.9 L283.1 62.4 L278.6 66.2 L280.0 71.9 L275.0 68.8 L270.0 71.9 L271.4 66.2 L266.9 62.4 L272.8 61.9 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- 门楣与牌匾 -->
+  <rect x="160" y="92" width="230" height="38" rx="9" fill="#1D4E89" stroke="#1C1C1E" stroke-width="7"/>
+  <rect x="213" y="97" width="124" height="30" rx="8" fill="#D9A441" stroke="#1C1C1E" stroke-width="4.5"/>
+  <text x="275" y="120" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="800" fill="#123563" letter-spacing="1" data-role="art-plaque">竢实扬华</text>
+  <!-- 立柱 -->
+  <rect x="168" y="128" width="34" height="88" rx="8" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="7"/>
+  <rect x="348" y="128" width="34" height="88" rx="8" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="7"/>
+  <rect x="168" y="144" width="34" height="10" rx="4" fill="#D9A441"/>
+  <rect x="348" y="144" width="34" height="10" rx="4" fill="#D9A441"/>
+  <!-- 台阶 -->
+  <rect x="148" y="216" width="254" height="16" rx="8" fill="#D9A441" stroke="#1C1C1E" stroke-width="6.5"/>
+  <rect x="132" y="231" width="286" height="12" rx="6" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="6.5"/>
+  <!-- 星芒点缀 -->
+  <path d="M132.0 105.0 L133.9 114.1 L143.0 116.0 L133.9 117.9 L132.0 127.0 L130.1 117.9 L121.0 116.0 L130.1 114.1 Z" fill="#D9A441" stroke="#D9A441" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M418.0 105.0 L419.9 114.1 L429.0 116.0 L419.9 117.9 L418.0 127.0 L416.1 117.9 L407.0 116.0 L416.1 114.1 Z" fill="#D9A441" stroke="#D9A441" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M162.0 32.0 L163.4 38.6 L170.0 40.0 L163.4 41.4 L162.0 48.0 L160.6 41.4 L154.0 40.0 L160.6 38.6 Z" fill="#D9A441" stroke="#D9A441" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M388.0 32.0 L389.4 38.6 L396.0 40.0 L389.4 41.4 L388.0 48.0 L386.6 41.4 L380.0 40.0 L386.6 38.6 Z" fill="#D9A441" stroke="#D9A441" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="112" cy="154" r="4.5" fill="#D9A441"/>
+  <circle cx="438" cy="154" r="4.5" fill="#D9A441"/>
+    </g>
+    <!-- 标题、描述、一句话 -->
+    <text data-role="title" data-maxw="550" x="40" y="580" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="700" fill="#1C1C1E" letter-spacing="0.5">竢实扬华</text>
+    <text data-role="desc" data-maxw="550" x="40" y="622" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22.5" font-weight="400" fill="#6E6E73" letter-spacing="0.2"><tspan x="40" y="622">1896 年山海关北洋铁路官学堂始创。</tspan><tspan x="40" y="656">彩蛋卡 -1 照常计入手牌和，无处置能力。</tspan></text>
+    <rect data-box="short" x="40" y="682" width="550" height="50" rx="16" fill="#E8EEF8"/>
+    <rect x="58" y="696.5" width="4.5" height="21" rx="2.25" fill="#1D4E89"/>
+    <text data-role="short" data-maxw="470" x="74" y="714.5" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="600" fill="#123563" letter-spacing="0.3">竢实扬华，自强不息。</text>
+    <!-- 分隔线 -->
+    <path d="M40 753 H590" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/>
+    <!-- 权重条：13 个等宽圆角小格，从左起填充前 N 格（0 不填、13 全填） -->
+    <g data-role="weight-bar" data-box="weight-bar" data-weight="-1" data-cells="13">
+      <rect data-cell="0" data-filled="0" x="40.00" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="1" data-filled="0" x="82.77" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="2" data-filled="0" x="125.54" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="3" data-filled="0" x="168.31" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="4" data-filled="0" x="211.08" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="5" data-filled="0" x="253.85" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="6" data-filled="0" x="296.62" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="7" data-filled="0" x="339.38" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="8" data-filled="0" x="382.15" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="9" data-filled="0" x="424.92" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="10" data-filled="0" x="467.69" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="11" data-filled="0" x="510.46" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="12" data-filled="0" x="553.23" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+    </g>
+    <!-- 游戏名 -->
+    <text data-role="brand" x="319.5" y="832" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="33" font-weight="700" fill="#1C1C1E" letter-spacing="9">流片前夜</text>
+    <text data-role="brand-sub" x="318.0" y="856" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="6">风险敞口</text>
+  </g>
+  <rect x="0.75" y="0.75" width="628.5" height="878.5" rx="43.25" fill="none" stroke="#1C1C1E" stroke-opacity="0.08" stroke-width="1.5"/>
+</svg>

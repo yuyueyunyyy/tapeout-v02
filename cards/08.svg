@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="880" viewBox="0 0 630 880" role="img" aria-label="流片前夜 · 风险敞口：工段 验证，序号 8，覆盖率 98%">
+  <defs>
+    <clipPath id="card-clip"><rect x="0" y="0" width="630" height="880" rx="44"/></clipPath>
+  </defs>
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="630" height="880" fill="#F2F2F7"/>
+    <!-- 顶部：工段（左上） + 能力（右上，仅能力牌） -->
+    <rect data-box="stage" x="40" y="36" width="126.0" height="38" rx="19.0" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/><circle cx="61.5" cy="55.0" r="4.5" fill="#EBA21B"/><text data-role="stage-kicker" x="74" y="60.3" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="1">工段</text><text data-role="stage-value" x="111" y="61.7" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="600" fill="#1C1C1E" letter-spacing="0.5">验证</text>
+    <g data-role="ability-chip" data-ability="self" data-chip-h="48" data-icon-size="27" data-text-size="24"><rect data-box="ability" x="470.0" y="36" width="120.0" height="48" rx="24.0" fill="#FBF0DA" stroke="#745014" stroke-opacity="0.42" stroke-width="1.8"/><g data-role="ability-icon" transform="translate(481.54 42.23) scale(1.5254)" fill="none" stroke="#745014" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.4 12a7.4 7.4 0 1 1-2.2-5.3"/><path d="M19.6 3.9v3.6h-3.6"/><path d="M8.6 12.3l2.3 2.3 4.5-4.9"/></g><text data-role="ability" x="523.0" y="68.5" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" fill="#745014" letter-spacing="0.5">自查</text></g>
+    <!-- 序号 / 风险值 -->
+    <text data-role="num" x="35" y="216" font-family="'SF Pro Display', 'SF Pro Rounded', 'SF Pro Text', '-apple-system', 'Segoe UI', 'Helvetica Neue', 'Arial', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="154" font-weight="700" letter-spacing="-3" fill="#B4760D">8</text>
+    <!-- 图案区 -->
+    <rect data-box="tile" x="40" y="238" width="550" height="274" rx="34" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.06" stroke-width="1.5"/>
+    <g data-role="art" transform="translate(40 238)">
+      <circle cx="275" cy="137" r="104" fill="#FBF0DA"/>
+  <rect x="146" y="50" width="220" height="172" rx="26" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="7"/>
+  <rect x="176" y="84" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="204" y="84" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="232" y="84" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="260" y="84" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="288" y="84" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="316" y="84" width="20" height="20" rx="7" fill="#FBF0DA" stroke="#EBA21B" stroke-width="3.5" stroke-dasharray="5 4.5"/>
+  <rect x="176" y="112" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="204" y="112" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="232" y="112" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="260" y="112" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="288" y="112" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="316" y="112" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="176" y="140" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="204" y="140" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="232" y="140" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="260" y="140" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="288" y="140" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="316" y="140" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="176" y="168" width="20" height="20" rx="7" fill="#FBF0DA" stroke="#EBA21B" stroke-width="3.5" stroke-dasharray="5 4.5"/>
+  <rect x="204" y="168" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="232" y="168" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="260" y="168" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="288" y="168" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="316" y="168" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <path d="M350 111 L388 149" stroke="#1C1C1E" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="330" cy="92" r="31" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="7"/>
+  <rect x="320" y="82" width="20" height="20" rx="7" fill="#FBF0DA" stroke="#EBA21B" stroke-width="4" stroke-dasharray="5 4.5"/>
+    </g>
+    <!-- 标题、描述、一句话 -->
+    <text data-role="title" data-maxw="550" x="40" y="580" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="700" fill="#1C1C1E" letter-spacing="0.5">覆盖率 98%</text>
+    <text data-role="desc" data-maxw="550" x="40" y="622" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22.5" font-weight="400" fill="#6E6E73" letter-spacing="0.2"><tspan x="40" y="622">覆盖率报告很漂亮，</tspan><tspan x="40" y="656">几个关键边界用例被标成“等价类”跳过。</tspan></text>
+    <rect data-box="short" x="40" y="682" width="550" height="50" rx="16" fill="#FBF0DA"/>
+    <rect x="58" y="696.5" width="4.5" height="21" rx="2.25" fill="#EBA21B"/>
+    <text data-role="short" data-maxw="470" x="74" y="714.5" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="600" fill="#B4760D" letter-spacing="0.3">98% 覆盖率，跳过关键场景。</text>
+    <!-- 分隔线 -->
+    <path d="M40 753 H590" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/>
+    <!-- 权重条：13 个等宽圆角小格，从左起填充前 N 格（0 不填、13 全填） -->
+    <g data-role="weight-bar" data-box="weight-bar" data-weight="8" data-cells="13">
+      <rect data-cell="0" data-filled="1" x="40.00" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="1" data-filled="1" x="82.77" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="2" data-filled="1" x="125.54" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="3" data-filled="1" x="168.31" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="4" data-filled="1" x="211.08" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="5" data-filled="1" x="253.85" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="6" data-filled="1" x="296.62" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="7" data-filled="1" x="339.38" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="8" data-filled="0" x="382.15" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="9" data-filled="0" x="424.92" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="10" data-filled="0" x="467.69" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="11" data-filled="0" x="510.46" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="12" data-filled="0" x="553.23" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+    </g>
+    <!-- 游戏名 -->
+    <text data-role="brand" x="319.5" y="832" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="33" font-weight="700" fill="#1C1C1E" letter-spacing="9">流片前夜</text>
+    <text data-role="brand-sub" x="318.0" y="856" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="6">风险敞口</text>
+  </g>
+  <rect x="0.75" y="0.75" width="628.5" height="878.5" rx="43.25" fill="none" stroke="#1C1C1E" stroke-opacity="0.08" stroke-width="1.5"/>
+</svg>

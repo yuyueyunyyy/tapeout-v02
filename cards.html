@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>卡牌 · 流片前夜</title>
+<meta name="description" content="《流片前夜 · 风险敞口》15 种牌面，53 张牌。">
+<meta name="theme-color" content="#F2F2F7">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="assets/img/app-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/app-icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-page="cards">
+<a class="skip-link" href="#main">跳到正文</a><header class="site-header"><div class="header-inner"><a class="brand" href="index.html" aria-label="流片前夜首页"><img class="brand-icon" src="assets/img/app-icon.svg" alt=""><span class="brand-text"><b>流片前夜</b><small>风险敞口</small></span></a><nav class="site-nav" aria-label="主导航"><a href="index.html" data-nav="home">首页</a><a href="rules.html" data-nav="rules">规则</a><a href="cards.html" data-nav="cards">卡牌</a><a href="play.html" data-nav="play">游玩</a></nav></div></header>
+<main id="main" class="cards-main">
+  <section class="page-head">
+    <div class="page-head-copy">
+      <h1>卡牌</h1>
+      <p class="lede">15 种牌面，53 张牌。能力卡可在从牌堆抽出并弃掉时发动处置能力；彩蛋卡 -1「竢实扬华」仅 1 张、无能力，排在最后。</p>
+    </div>
+  </section>
+  <section class="cards-content">
+    <div class="cards-toolbar">
+      <div class="segmented" role="group" aria-label="卡牌筛选">
+        <button type="button" class="is-active" data-view="all" aria-pressed="true">全部卡牌</button>
+        <button type="button" data-view="ability" aria-pressed="false">能力卡</button>
+        <button type="button" data-view="egg" aria-pressed="false">彩蛋卡</button>
+      </div>
+    </div>
+    <div class="card-grid" id="cardGrid"><button class="lib-card" type="button" data-num="0" data-ability="" data-title="零风险" aria-label="00 零风险，无处置能力，点开查看"><span class="card-art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="630" height="880" viewBox="0 0 630 880">
+  <defs>
+    <clipPath id="card-clip"><rect x="0" y="0" width="630" height="880" rx="44"/></clipPath>
+  </defs>
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="630" height="880" fill="#F2F2F7"/>
+    <!-- 顶部：工段（左上） + 能力（右上，仅能力牌） -->
+    <rect data-box="stage" x="40" y="36" width="126.0" height="38" rx="19.0" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/><circle cx="61.5" cy="55.0" r="4.5" fill="#0A9E93"/><text data-role="stage-kicker" x="74" y="60.3" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="1">工段</text><text data-role="stage-value" x="111" y="61.7" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="600" fill="#1C1C1E" letter-spacing="0.5">状态</text>
+    
+    <!-- 序号 / 风险值 -->
+    <text data-role="num" x="35" y="216" font-family="'SF Pro Display', 'SF Pro Rounded', 'SF Pro Text', '-apple-system', 'Segoe UI', 'Helvetica Neue', 'Arial', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="154" font-weight="700" letter-spacing="-3" fill="#077C74">0</text>
+    <!-- 图案区 -->
+    <rect data-box="tile" x="40" y="238" width="550" height="274" rx="34" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.06" stroke-width="1.5"/>
+    <g data-role="art" transform="translate(40 238)">
+      <circle cx="275" cy="137" r="104" fill="#DCF3EF"/>
+  <path d="M335.9 192.9 A82 82 0 1 1 353.0 112.7" fill="none" stroke="#0A9E93" stroke-width="8" stroke-linecap="round"/>
+  <path d="M353.0 112.7 L333.6 96.9 M353.0 112.7 L359.5 88.5" fill="none" stroke="#0A9E93" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="275" cy="138" r="48" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="7"/>
+  <path d="M252 139 L266 153 L298 119" fill="none" stroke="#0A9E93" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <!-- 标题、描述、一句话 -->
+    <text data-role="title" data-maxw="550" x="40" y="580" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="700" fill="#1C1C1E" letter-spacing="0.5">零风险</text>
+    <text data-role="desc" data-maxw="550" x="40" y="622" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22.5" font-weight="400" fill="#6E6E73" letter-spacing="0.2">所有验证与评审闭环，问题清单清零，记录完整。</text>
+    <rect data-box="short" x="40" y="682" width="550" height="50" rx="16" fill="#DCF3EF"/>
+    <rect x="58" y="696.5" width="4.5" height="21" rx="2.25" fill="#0A9E93"/>
+    <text data-role="short" data-maxw="470" x="74" y="714.5" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="600" fill="#077C74" letter-spacing="0.3">验证闭环，问题清零。</text>
+    <!-- 分隔线 -->
+    <path d="M40 753 H590" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/>
+    <!-- 权重条：13 个等宽圆角小格，从左起填充前 N 格（0 不填、13 全填） -->
+    <g data-role="weight-bar" data-box="weight-bar" data-weight="0" data-cells="13">
+      <rect data-cell="0" data-filled="0" x="40.00" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="1" data-filled="0" x="82.77" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="2" data-filled="0" x="125.54" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="3" data-filled="0" x="168.31" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="4" data-filled="0" x="211.08" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="5" data-filled="0" x="253.85" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="6" data-filled="0" x="296.62" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="7" data-filled="0" x="339.38" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="8" data-filled="0" x="382.15" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="9" data-filled="0" x="424.92" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="10" data-filled="0" x="467.69" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="11" data-filled="0" x="510.46" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="12" data-filled="0" x="553.23" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+    </g>
+    <!-- 游戏名 -->
+    <text data-role="brand" x="319.5" y="832" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="33" font-weight="700" fill="#1C1C1E" letter-spacing="9">流片前夜</text>
+    <text data-role="brand-sub" x="318.0" y="856" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="6">风险敞口</text>
+  </g>
+  <rect x="0.75" y="0.75" width="628.5" height="878.5" rx="43.25" fill="none" stroke="#1C1C1E" stroke-opacity="0.08" stroke-width="1.5"/>
+</svg></span></button><button class="lib-card" type="button" data-num="1" data-ability="" data-title="节日礼" aria-label="01 节日礼，无处置能力，点开查看"><span class="card-art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="630" height="880" viewBox="0 0 630 880">
+  <defs>
+    <clipPath id="card-clip"><rect x="0" y="0" width="630" height="880" rx="44"/></clipPath>
+  </defs>
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="630" height="880" fill="#F2F2F7"/>
+    <!-- 顶部：工段（左上） + 能力（右上，仅能力牌） -->
+    <rect data-box="stage" x="40" y="36" width="144.5" height="38" rx="19.0" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/><circle cx="61.5" cy="55.0" r="4.5" fill="#52BD9C"/><text data-role="stage-kicker" x="74" y="60.3" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="1">工段</text><text data-role="stage-value" x="111" y="61.7" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="600" fill="#1C1C1E" letter-spacing="0.5">供应链</text>
+    
+    <!-- 序号 / 风险值 -->
+    <text data-role="num" x="35" y="216" font-family="'SF Pro Display', 'SF Pro Rounded', 'SF Pro Text', '-apple-system', 'Segoe UI', 'Helvetica Neue', 'Arial', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="154" font-weight="700" letter-spacing="-3" fill="#2F9175">1</text>
+    <!-- 图案区 -->
+    <rect data-box="tile" x="40" y="238" width="550" height="274" rx="34" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.06" stroke-width="1.5"/>
+    <g data-role="art" transform="translate(40 238)">
+      <circle cx="275" cy="137" r="104" fill="#E3F4EE"/>
+  <rect x="195" y="150" width="160" height="100" rx="15" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="7"/>
+  <rect x="263" y="150" width="24" height="100" fill="#52BD9C"/>
+  <rect x="181" y="114" width="188" height="44" rx="13" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="7"/>
+  <rect x="263" y="114" width="24" height="44" fill="#52BD9C"/>
+  <path d="M275 114 C258 80 218 80 218 102 C218 120 250 122 275 114 Z" fill="#52BD9C" stroke="#1C1C1E" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M275 114 C292 80 332 80 332 102 C332 120 300 122 275 114 Z" fill="#52BD9C" stroke="#1C1C1E" stroke-width="7" stroke-linejoin="round"/>
+  <circle cx="275" cy="114" r="11" fill="#52BD9C" stroke="#1C1C1E" stroke-width="7"/>
+  <path d="M150.0 78.0 L152.4 89.6 L164.0 92.0 L152.4 94.4 L150.0 106.0 L147.6 94.4 L136.0 92.0 L147.6 89.6 Z" fill="#52BD9C" stroke="#52BD9C" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M402.0 107.0 L403.9 116.1 L413.0 118.0 L403.9 119.9 L402.0 129.0 L400.1 119.9 L391.0 118.0 L400.1 116.1 Z" fill="#52BD9C" stroke="#52BD9C" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="170" cy="64" r="5" fill="#52BD9C"/>
+  <circle cx="388" cy="88" r="4.5" fill="#52BD9C"/>
+  <circle cx="145" cy="196" r="4.5" fill="#52BD9C"/>
+    </g>
+    <!-- 标题、描述、一句话 -->
+    <text data-role="title" data-maxw="550" x="40" y="580" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="700" fill="#1C1C1E" letter-spacing="0.5">节日礼</text>
+    <text data-role="desc" data-maxw="550" x="40" y="622" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22.5" font-weight="400" fill="#6E6E73" letter-spacing="0.2"><tspan x="40" y="622">供应商在流片前送来节日礼盒，</tspan><tspan x="40" y="656">对方正在争取下一批订单。</tspan></text>
+    <rect data-box="short" x="40" y="682" width="550" height="50" rx="16" fill="#E3F4EE"/>
+    <rect x="58" y="696.5" width="4.5" height="21" rx="2.25" fill="#52BD9C"/>
+    <text data-role="short" data-maxw="470" x="74" y="714.5" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="600" fill="#2F9175" letter-spacing="0.3">流片前的礼盒，收不收？</text>
+    <!-- 分隔线 -->
+    <path d="M40 753 H590" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/>
+    <!-- 权重条：13 个等宽圆角小格，从左起填充前 N 格（0 不填、13 全填） -->
+    <g data-role="weight-bar" data-box="weight-bar" data-weight="1" data-cells="13">
+      <rect data-cell="0" data-filled="1" x="40.00" y="768" width="36.77" height="14" rx="5" fill="#52BD9C"/>
+      <rect data-cell="1" data-filled="0" x="82.77" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="2" data-filled="0" x="125.54" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="3" data-filled="0" x="168.31" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="4" data-filled="0" x="211.08" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="5" data-filled="0" x="253.85" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="6" data-filled="0" x="296.62" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="7" data-filled="0" x="339.38" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="8" data-filled="0" x="382.15" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="9" data-filled="0" x="424.92" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="10" data-filled="0" x="467.69" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="11" data-filled="0" x="510.46" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="12" data-filled="0" x="553.23" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+    </g>
+    <!-- 游戏名 -->
+    <text data-role="brand" x="319.5" y="832" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="33" font-weight="700" fill="#1C1C1E" letter-spacing="9">流片前夜</text>
+    <text data-role="brand-sub" x="318.0" y="856" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="6">风险敞口</text>
+  </g>
+  <rect x="0.75" y="0.75" width="628.5" height="878.5" rx="43.25" fill="none" stroke="#1C1C1E" stroke-opacity="0.08" stroke-width="1.5"/>
+</svg></span></button><button class="lib-card" type="button" data-num="2" data-ability="" data-title="署名顺序" aria-label="02 署名顺序，无处置能力，点开查看"><span class="card-art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="630" height="880" viewBox="0 0 630 880">
+  <defs>
+    <clipPath id="card-clip"><rect x="0" y="0" width="630" height="880" rx="44"/></clipPath>
+  </defs>
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="630" height="880" fill="#F2F2F7"/>
+    <!-- 顶部：工段（左上） + 能力（右上，仅能力牌） -->
+    <rect data-box="stage" x="40" y="36" width="126.0" height="38" rx="19.0" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/><circle cx="61.5" cy="55.0" r="4.5" fill="#52BD9C"/><text data-role="stage-kicker" x="74" y="60.3" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="1">工段</text><text data-role="stage-value" x="111" y="61.7" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="600" fill="#1C1C1E" letter-spacing="0.5">组织</text>
+    
+    <!-- 序号 / 风险值 -->
+    <text data-role="num" x="35" y="216" font-family="'SF Pro Display', 'SF Pro Rounded', 'SF Pro Text', '-apple-system', 'Segoe UI', 'Helvetica Neue', 'Arial', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="154" font-weight="700" letter-spacing="-3" fill="#2F9175">2</text>
+    <!-- 图案区 -->
+    <rect data-box="tile" x="40" y="238" width="550" height="274" rx="34" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.06" stroke-width="1.5"/>
+    <g data-role="art" transform="translate(40 238)">
+      <circle cx="275" cy="137" r="104" fill="#E3F4EE"/>
+  <rect x="143" y="44" width="190" height="192" rx="24" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="7"/>
+  <circle cx="238" cy="84" r="23" fill="#E3F4EE" stroke="#1C1C1E" stroke-width="6"/>
+  <path d="M238.0 73.0 L241.4 81.3 L250.4 82.0 L243.6 87.8 L245.6 96.5 L238.0 91.8 L230.4 96.5 L232.4 87.8 L225.6 82.0 L234.6 81.3 Z" fill="#52BD9C" stroke="#52BD9C" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M172 126 H304" stroke="#E5E5EA" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="187" cy="155" r="14" fill="#E5E5EA" stroke="#1C1C1E" stroke-width="5.5"/>
+  <rect x="213" y="147" width="92" height="15" rx="7.5" fill="#D5D5DC"/>
+  <circle cx="187" cy="197" r="14" fill="#E3F4EE" stroke="#1C1C1E" stroke-width="5.5"/>
+  <circle cx="187" cy="197" r="5" fill="#52BD9C"/>
+  <rect x="213" y="189" width="80" height="15" rx="7.5" fill="#52BD9C"/>
+  <path d="M368 190 V152 M355 166 L368 150 L381 166" fill="none" stroke="#52BD9C" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M400 150 V188 M387 174 L400 190 L413 174" fill="none" stroke="#52BD9C" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <!-- 标题、描述、一句话 -->
+    <text data-role="title" data-maxw="550" x="40" y="580" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="700" fill="#1C1C1E" letter-spacing="0.5">署名顺序</text>
+    <text data-role="desc" data-maxw="550" x="40" y="622" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22.5" font-weight="400" fill="#6E6E73" letter-spacing="0.2"><tspan x="40" y="622">项目获奖申报，同事把你主导的模块写</tspan><tspan x="40" y="656">成他的个人成果，来问“有没有意见”。</tspan></text>
+    <rect data-box="short" x="40" y="682" width="550" height="50" rx="16" fill="#E3F4EE"/>
+    <rect x="58" y="696.5" width="4.5" height="21" rx="2.25" fill="#52BD9C"/>
+    <text data-role="short" data-maxw="470" x="74" y="714.5" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="600" fill="#2F9175" letter-spacing="0.3">你的模块，写上了他的名字。</text>
+    <!-- 分隔线 -->
+    <path d="M40 753 H590" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/>
+    <!-- 权重条：13 个等宽圆角小格，从左起填充前 N 格（0 不填、13 全填） -->
+    <g data-role="weight-bar" data-box="weight-bar" data-weight="2" data-cells="13">
+      <rect data-cell="0" data-filled="1" x="40.00" y="768" width="36.77" height="14" rx="5" fill="#52BD9C"/>
+      <rect data-cell="1" data-filled="1" x="82.77" y="768" width="36.77" height="14" rx="5" fill="#52BD9C"/>
+      <rect data-cell="2" data-filled="0" x="125.54" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="3" data-filled="0" x="168.31" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="4" data-filled="0" x="211.08" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="5" data-filled="0" x="253.85" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="6" data-filled="0" x="296.62" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="7" data-filled="0" x="339.38" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="8" data-filled="0" x="382.15" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="9" data-filled="0" x="424.92" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="10" data-filled="0" x="467.69" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="11" data-filled="0" x="510.46" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="12" data-filled="0" x="553.23" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+    </g>
+    <!-- 游戏名 -->
+    <text data-role="brand" x="319.5" y="832" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="33" font-weight="700" fill="#1C1C1E" letter-spacing="9">流片前夜</text>
+    <text data-role="brand-sub" x="318.0" y="856" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="6">风险敞口</text>
+  </g>
+  <rect x="0.75" y="0.75" width="628.5" height="878.5" rx="43.25" fill="none" stroke="#1C1C1E" stroke-opacity="0.08" stroke-width="1.5"/>
+</svg></span></button><button class="lib-card" type="button" data-num="3" data-ability="" data-title="不可能的排期" aria-label="03 不可能的排期，无处置能力，点开查看"><span class="card-art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="630" height="880" viewBox="0 0 630 880">
+  <defs>
+    <clipPath id="card-clip"><rect x="0" y="0" width="630" height="880" rx="44"/></clipPath>
+  </defs>
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="630" height="880" fill="#F2F2F7"/>
+    <!-- 顶部：工段（左上） + 能力（右上，仅能力牌） -->
+    <rect data-box="stage" x="40" y="36" width="126.0" height="38" rx="19.0" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/><circle cx="61.5" cy="55.0" r="4.5" fill="#52BD9C"/><text data-role="stage-kicker" x="74" y="60.3" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="1">工段</text><text data-role="stage-value" x="111" y="61.7" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="600" fill="#1C1C1E" letter-spacing="0.5">组织</text>
+    
+    <!-- 序号 / 风险值 -->
+    <text data-role="num" x="35" y="216" font-family="'SF Pro Display', 'SF Pro Rounded', 'SF Pro Text', '-apple-system', 'Segoe UI', 'Helvetica Neue', 'Arial', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="154" font-weight="700" letter-spacing="-3" fill="#2F9175">3</text>
+    <!-- 图案区 -->
+    <rect data-box="tile" x="40" y="238" width="550" height="274" rx="34" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.06" stroke-width="1.5"/>
+    <g data-role="art" transform="translate(40 238)">
+      <circle cx="275" cy="137" r="104" fill="#E3F4EE"/>
+  <rect x="128" y="66" width="196" height="172" rx="24" fill="#FFFFFF"/>
+  <path d="M152 66 H300 A24 24 0 0 1 324 90 V112 H128 V90 A24 24 0 0 1 152 66 Z" fill="#E3F4EE"/>
+  <path d="M128 112 H324" stroke="#1C1C1E" stroke-width="7"/>
+  <rect x="128" y="66" width="196" height="172" rx="24" fill="none" stroke="#1C1C1E" stroke-width="7"/>
+  <path d="M178 52 V80 M274 52 V80" stroke="#1C1C1E" stroke-width="8" stroke-linecap="round"/>
+  <rect x="158" y="132" width="24" height="24" rx="7" fill="#E5E5EA"/>
+  <rect x="194" y="132" width="24" height="24" rx="7" fill="#E5E5EA"/>
+  <rect x="230" y="132" width="24" height="24" rx="7" fill="#E5E5EA"/>
+  <rect x="266" y="132" width="24" height="24" rx="7" fill="#E5E5EA"/>
+  <rect x="158" y="166" width="24" height="24" rx="7" fill="#E5E5EA"/>
+  <rect x="194" y="166" width="24" height="24" rx="7" fill="#E5E5EA"/>
+  <rect x="230" y="166" width="24" height="24" rx="7" fill="#E5E5EA"/>
+  <rect x="266" y="166" width="24" height="24" rx="7" fill="#E5E5EA"/>
+  <rect x="158" y="200" width="24" height="24" rx="7" fill="#E5E5EA"/>
+  <rect x="194" y="200" width="24" height="24" rx="7" fill="#E5E5EA"/>
+  <rect x="230" y="200" width="24" height="24" rx="7" fill="#52BD9C"/>
+  <rect x="266" y="200" width="24" height="24" rx="7" fill="#52BD9C"/>
+  <path d="M366 70 H426" stroke="#1C1C1E" stroke-width="8" stroke-linecap="round"/>
+  <path d="M366 204 H426" stroke="#1C1C1E" stroke-width="8" stroke-linecap="round"/>
+  <path d="M378 72 H414 C414 104 405 122 396 137 C405 152 414 170 414 202 H378 C378 170 387 152 396 137 C387 122 378 104 378 72 Z" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M385 80 H407 L396 108 Z" fill="#52BD9C"/>
+  <path d="M383 198 C388 184 404 184 409 198 Z" fill="#52BD9C"/>
+  <circle cx="396" cy="122" r="3.6" fill="#52BD9C"/>
+    </g>
+    <!-- 标题、描述、一句话 -->
+    <text data-role="title" data-maxw="550" x="40" y="580" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="700" fill="#1C1C1E" letter-spacing="0.5">不可能的排期</text>
+    <text data-role="desc" data-maxw="550" x="40" y="622" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22.5" font-weight="400" fill="#6E6E73" letter-spacing="0.2"><tspan x="40" y="622">距流片只剩三周，</tspan><tspan x="40" y="656">经理让你在计划表上签“可按期完成”。</tspan></text>
+    <rect data-box="short" x="40" y="682" width="550" height="50" rx="16" fill="#E3F4EE"/>
+    <rect x="58" y="696.5" width="4.5" height="21" rx="2.25" fill="#52BD9C"/>
+    <text data-role="short" data-maxw="470" x="74" y="714.5" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="600" fill="#2F9175" letter-spacing="0.3">三周流片，签不签？</text>
+    <!-- 分隔线 -->
+    <path d="M40 753 H590" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/>
+    <!-- 权重条：13 个等宽圆角小格，从左起填充前 N 格（0 不填、13 全填） -->
+    <g data-role="weight-bar" data-box="weight-bar" data-weight="3" data-cells="13">
+      <rect data-cell="0" data-filled="1" x="40.00" y="768" width="36.77" height="14" rx="5" fill="#52BD9C"/>
+      <rect data-cell="1" data-filled="1" x="82.77" y="768" width="36.77" height="14" rx="5" fill="#52BD9C"/>
+      <rect data-cell="2" data-filled="1" x="125.54" y="768" width="36.77" height="14" rx="5" fill="#52BD9C"/>
+      <rect data-cell="3" data-filled="0" x="168.31" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="4" data-filled="0" x="211.08" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="5" data-filled="0" x="253.85" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="6" data-filled="0" x="296.62" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="7" data-filled="0" x="339.38" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="8" data-filled="0" x="382.15" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="9" data-filled="0" x="424.92" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="10" data-filled="0" x="467.69" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="11" data-filled="0" x="510.46" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="12" data-filled="0" x="553.23" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+    </g>
+    <!-- 游戏名 -->
+    <text data-role="brand" x="319.5" y="832" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="33" font-weight="700" fill="#1C1C1E" letter-spacing="9">流片前夜</text>
+    <text data-role="brand-sub" x="318.0" y="856" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="6">风险敞口</text>
+  </g>
+  <rect x="0.75" y="0.75" width="628.5" height="878.5" rx="43.25" fill="none" stroke="#1C1C1E" stroke-opacity="0.08" stroke-width="1.5"/>
+</svg></span></button><button class="lib-card" type="button" data-num="4" data-ability="" data-title="评审签字" aria-label="04 评审签字，无处置能力，点开查看"><span class="card-art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="630" height="880" viewBox="0 0 630 880">
+  <defs>
+    <clipPath id="card-clip"><rect x="0" y="0" width="630" height="880" rx="44"/></clipPath>
+  </defs>
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="630" height="880" fill="#F2F2F7"/>
+    <!-- 顶部：工段（左上） + 能力（右上，仅能力牌） -->
+    <rect data-box="stage" x="40" y="36" width="126.0" height="38" rx="19.0" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/><circle cx="61.5" cy="55.0" r="4.5" fill="#4C86F5"/><text data-role="stage-kicker" x="74" y="60.3" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="1">工段</text><text data-role="stage-value" x="111" y="61.7" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="600" fill="#1C1C1E" letter-spacing="0.5">架构</text>
+    
+    <!-- 序号 / 风险值 -->
+    <text data-role="num" x="35" y="216" font-family="'SF Pro Display', 'SF Pro Rounded', 'SF Pro Text', '-apple-system', 'Segoe UI', 'Helvetica Neue', 'Arial', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="154" font-weight="700" letter-spacing="-3" fill="#2F63CC">4</text>
+    <!-- 图案区 -->
+    <rect data-box="tile" x="40" y="238" width="550" height="274" rx="34" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.06" stroke-width="1.5"/>
+    <g data-role="art" transform="translate(40 238)">
+      <circle cx="275" cy="137" r="104" fill="#E5EEFD"/>
+  <path d="M372 72 L432 170 H312 Z" fill="#E5EEFD" stroke="#1C1C1E" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M372 104 V132" stroke="#4C86F5" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="372" cy="148" r="5.5" fill="#4C86F5"/>
+  <rect x="118" y="48" width="194" height="184" rx="22" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="7"/>
+  <rect x="144" y="74" width="96" height="13" rx="6.5" fill="#D5D5DC"/>
+  <rect x="144" y="95" width="64" height="11" rx="5.5" fill="#E5E5EA"/>
+  <path d="M144 152 H170 V124 H196 V152 H222 V124 H248 V152 H276" fill="none" stroke="#4C86F5" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M144 206 C156 188 166 216 180 200 C192 188 200 212 218 200" fill="none" stroke="#1C1C1E" stroke-width="6.5" stroke-linecap="round"/>
+  <path d="M144 222 H234" stroke="#E5E5EA" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="298" cy="208" r="27" fill="#4C86F5" stroke="#FFFFFF" stroke-width="8"/>
+  <path d="M286 208 L295 217 L311 198" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <!-- 标题、描述、一句话 -->
+    <text data-role="title" data-maxw="550" x="40" y="580" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="700" fill="#1C1C1E" letter-spacing="0.5">评审签字</text>
+    <text data-role="desc" data-maxw="550" x="40" y="622" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22.5" font-weight="400" fill="#6E6E73" letter-spacing="0.2"><tspan x="40" y="622">架构评审没人讨论你发现的时序隐患，</tspan><tspan x="40" y="656">纪要却写着“评审通过”。</tspan></text>
+    <rect data-box="short" x="40" y="682" width="550" height="50" rx="16" fill="#E5EEFD"/>
+    <rect x="58" y="696.5" width="4.5" height="21" rx="2.25" fill="#4C86F5"/>
+    <text data-role="short" data-maxw="470" x="74" y="714.5" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="600" fill="#2F63CC" letter-spacing="0.3">评审通过了，隐患没人提。</text>
+    <!-- 分隔线 -->
+    <path d="M40 753 H590" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/>
+    <!-- 权重条：13 个等宽圆角小格，从左起填充前 N 格（0 不填、13 全填） -->
+    <g data-role="weight-bar" data-box="weight-bar" data-weight="4" data-cells="13">
+      <rect data-cell="0" data-filled="1" x="40.00" y="768" width="36.77" height="14" rx="5" fill="#4C86F5"/>
+      <rect data-cell="1" data-filled="1" x="82.77" y="768" width="36.77" height="14" rx="5" fill="#4C86F5"/>
+      <rect data-cell="2" data-filled="1" x="125.54" y="768" width="36.77" height="14" rx="5" fill="#4C86F5"/>
+      <rect data-cell="3" data-filled="1" x="168.31" y="768" width="36.77" height="14" rx="5" fill="#4C86F5"/>
+      <rect data-cell="4" data-filled="0" x="211.08" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="5" data-filled="0" x="253.85" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="6" data-filled="0" x="296.62" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="7" data-filled="0" x="339.38" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="8" data-filled="0" x="382.15" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="9" data-filled="0" x="424.92" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="10" data-filled="0" x="467.69" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="11" data-filled="0" x="510.46" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="12" data-filled="0" x="553.23" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+    </g>
+    <!-- 游戏名 -->
+    <text data-role="brand" x="319.5" y="832" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="33" font-weight="700" fill="#1C1C1E" letter-spacing="9">流片前夜</text>
+    <text data-role="brand-sub" x="318.0" y="856" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="6">风险敞口</text>
+  </g>
+  <rect x="0.75" y="0.75" width="628.5" height="878.5" rx="43.25" fill="none" stroke="#1C1C1E" stroke-opacity="0.08" stroke-width="1.5"/>
+</svg></span></button><button class="lib-card" type="button" data-num="5" data-ability="" data-title="旧模块复用" aria-label="05 旧模块复用，无处置能力，点开查看"><span class="card-art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="630" height="880" viewBox="0 0 630 880">
+  <defs>
+    <clipPath id="card-clip"><rect x="0" y="0" width="630" height="880" rx="44"/></clipPath>
+  </defs>
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="630" height="880" fill="#F2F2F7"/>
+    <!-- 顶部：工段（左上） + 能力（右上，仅能力牌） -->
+    <rect data-box="stage" x="40" y="36" width="126.0" height="38" rx="19.0" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/><circle cx="61.5" cy="55.0" r="4.5" fill="#4C86F5"/><text data-role="stage-kicker" x="74" y="60.3" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="1">工段</text><text data-role="stage-value" x="111" y="61.7" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="600" fill="#1C1C1E" letter-spacing="0.5">架构</text>
+    
+    <!-- 序号 / 风险值 -->
+    <text data-role="num" x="35" y="216" font-family="'SF Pro Display', 'SF Pro Rounded', 'SF Pro Text', '-apple-system', 'Segoe UI', 'Helvetica Neue', 'Arial', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="154" font-weight="700" letter-spacing="-3" fill="#2F63CC">5</text>
+    <!-- 图案区 -->
+    <rect data-box="tile" x="40" y="238" width="550" height="274" rx="34" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.06" stroke-width="1.5"/>
+    <g data-role="art" transform="translate(40 238)">
+      <circle cx="275" cy="137" r="104" fill="#E5EEFD"/>
+  <path d="M127.3 104.6 A98 98 0 0 1 297.1 67.0" fill="none" stroke="#4C86F5" stroke-width="8" stroke-linecap="round"/>
+  <path d="M297.1 67.0 L274.2 59.6 M297.1 67.0 L293.7 43.2" fill="none" stroke="#4C86F5" stroke-width="8" stroke-linecap="round"/>
+  <path d="M316.7 155.4 A98 98 0 0 1 146.9 193.0" fill="none" stroke="#4C86F5" stroke-width="8" stroke-linecap="round"/>
+  <path d="M146.9 193.0 L169.8 200.4 M146.9 193.0 L150.3 216.8" fill="none" stroke="#4C86F5" stroke-width="8" stroke-linecap="round"/>
+  <path d="M190 48 V68 M190 192 V212" stroke="#1C1C1E" stroke-width="8" stroke-linecap="round"/>
+  <path d="M222 48 V68 M222 192 V212" stroke="#1C1C1E" stroke-width="8" stroke-linecap="round"/>
+  <path d="M254 48 V68 M254 192 V212" stroke="#1C1C1E" stroke-width="8" stroke-linecap="round"/>
+  <path d="M140 98 H160 M284 98 H304" stroke="#1C1C1E" stroke-width="8" stroke-linecap="round"/>
+  <path d="M140 130 H160 M284 130 H304" stroke="#1C1C1E" stroke-width="8" stroke-linecap="round"/>
+  <path d="M140 162 H160 M284 162 H304" stroke="#1C1C1E" stroke-width="8" stroke-linecap="round"/>
+  <rect x="160" y="68" width="124" height="124" rx="26" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="7"/>
+  <rect x="188" y="96" width="68" height="68" rx="16" fill="#E5EEFD"/>
+  <circle cx="222" cy="130" r="11" fill="#4C86F5"/>
+  <circle cx="388" cy="192" r="42" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="6.5"/>
+  <path d="M359 198 H417 V190 C417 184 412 181 404 180 L397 171 H379 L372 180 C364 181 359 184 359 190 Z" fill="#4C86F5" stroke="#1C1C1E" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M383 179 L387 174 H392 L397 179 Z" fill="#FFFFFF"/>
+  <circle cx="373" cy="201" r="9" fill="#1C1C1E" stroke="#FFFFFF" stroke-width="3.5"/>
+  <circle cx="403" cy="201" r="9" fill="#1C1C1E" stroke="#FFFFFF" stroke-width="3.5"/>
+  <circle cx="424" cy="148" r="20" fill="#4C86F5" stroke="#FFFFFF" stroke-width="6"/>
+  <text x="424" y="157" text-anchor="middle" font-family="'SF Pro Display', 'SF Pro Rounded', 'SF Pro Text', '-apple-system', 'Segoe UI', 'Helvetica Neue', 'Arial', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="800" fill="#FFFFFF" data-role="art-qm">?</text>
+    </g>
+    <!-- 标题、描述、一句话 -->
+    <text data-role="title" data-maxw="550" x="40" y="580" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="700" fill="#1C1C1E" letter-spacing="0.5">旧模块复用</text>
+    <text data-role="desc" data-maxw="550" x="40" y="622" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22.5" font-weight="400" fill="#6E6E73" letter-spacing="0.2"><tspan x="40" y="622">上一代模块能省两个月，</tspan><tspan x="40" y="656">但它从没在车规场景下验证过。</tspan></text>
+    <rect data-box="short" x="40" y="682" width="550" height="50" rx="16" fill="#E5EEFD"/>
+    <rect x="58" y="696.5" width="4.5" height="21" rx="2.25" fill="#4C86F5"/>
+    <text data-role="short" data-maxw="470" x="74" y="714.5" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="600" fill="#2F63CC" letter-spacing="0.3">省两个月，没跑过车规。</text>
+    <!-- 分隔线 -->
+    <path d="M40 753 H590" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/>
+    <!-- 权重条：13 个等宽圆角小格，从左起填充前 N 格（0 不填、13 全填） -->
+    <g data-role="weight-bar" data-box="weight-bar" data-weight="5" data-cells="13">
+      <rect data-cell="0" data-filled="1" x="40.00" y="768" width="36.77" height="14" rx="5" fill="#4C86F5"/>
+      <rect data-cell="1" data-filled="1" x="82.77" y="768" width="36.77" height="14" rx="5" fill="#4C86F5"/>
+      <rect data-cell="2" data-filled="1" x="125.54" y="768" width="36.77" height="14" rx="5" fill="#4C86F5"/>
+      <rect data-cell="3" data-filled="1" x="168.31" y="768" width="36.77" height="14" rx="5" fill="#4C86F5"/>
+      <rect data-cell="4" data-filled="1" x="211.08" y="768" width="36.77" height="14" rx="5" fill="#4C86F5"/>
+      <rect data-cell="5" data-filled="0" x="253.85" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="6" data-filled="0" x="296.62" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="7" data-filled="0" x="339.38" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="8" data-filled="0" x="382.15" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="9" data-filled="0" x="424.92" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="10" data-filled="0" x="467.69" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="11" data-filled="0" x="510.46" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="12" data-filled="0" x="553.23" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+    </g>
+    <!-- 游戏名 -->
+    <text data-role="brand" x="319.5" y="832" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="33" font-weight="700" fill="#1C1C1E" letter-spacing="9">流片前夜</text>
+    <text data-role="brand-sub" x="318.0" y="856" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="6">风险敞口</text>
+  </g>
+  <rect x="0.75" y="0.75" width="628.5" height="878.5" rx="43.25" fill="none" stroke="#1C1C1E" stroke-opacity="0.08" stroke-width="1.5"/>
+</svg></span></button><button class="lib-card" type="button" data-num="6" data-ability="" data-title="校准过期" aria-label="06 校准过期，无处置能力，点开查看"><span class="card-art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="630" height="880" viewBox="0 0 630 880">
+  <defs>
+    <clipPath id="card-clip"><rect x="0" y="0" width="630" height="880" rx="44"/></clipPath>
+  </defs>
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="630" height="880" fill="#F2F2F7"/>
+    <!-- 顶部：工段（左上） + 能力（右上，仅能力牌） -->
+    <rect data-box="stage" x="40" y="36" width="126.0" height="38" rx="19.0" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/><circle cx="61.5" cy="55.0" r="4.5" fill="#4C86F5"/><text data-role="stage-kicker" x="74" y="60.3" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="1">工段</text><text data-role="stage-value" x="111" y="61.7" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="600" fill="#1C1C1E" letter-spacing="0.5">验证</text>
+    
+    <!-- 序号 / 风险值 -->
+    <text data-role="num" x="35" y="216" font-family="'SF Pro Display', 'SF Pro Rounded', 'SF Pro Text', '-apple-system', 'Segoe UI', 'Helvetica Neue', 'Arial', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="154" font-weight="700" letter-spacing="-3" fill="#2F63CC">6</text>
+    <!-- 图案区 -->
+    <rect data-box="tile" x="40" y="238" width="550" height="274" rx="34" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.06" stroke-width="1.5"/>
+    <g data-role="art" transform="translate(40 238)">
+      <circle cx="275" cy="137" r="104" fill="#E5EEFD"/>
+  <path d="M170.3 186.0 A92 92 0 1 1 329.7 186.0" fill="none" stroke="#1C1C1E" stroke-width="8" stroke-linecap="round"/>
+  <path d="M331.2 96.8 A92 92 0 0 1 331.2 183.2" fill="none" stroke="#4C86F5" stroke-width="8" stroke-linecap="round"/>
+  <path d="M182.4 158.1 L170.8 161.2" stroke="#C7C7CC" stroke-width="6" stroke-linecap="round"/><path d="M182.4 121.9 L170.8 118.8" stroke="#C7C7CC" stroke-width="6" stroke-linecap="round"/><path d="M200.5 90.5 L192.0 82.0" stroke="#C7C7CC" stroke-width="6" stroke-linecap="round"/><path d="M231.9 72.4 L228.8 60.8" stroke="#C7C7CC" stroke-width="6" stroke-linecap="round"/><path d="M268.1 72.4 L271.2 60.8" stroke="#C7C7CC" stroke-width="6" stroke-linecap="round"/><path d="M299.5 90.5 L308.0 82.0" stroke="#C7C7CC" stroke-width="6" stroke-linecap="round"/><path d="M317.6 121.9 L329.2 118.8" stroke="#C7C7CC" stroke-width="6" stroke-linecap="round"/><path d="M317.6 158.1 L329.2 161.2" stroke="#C7C7CC" stroke-width="6" stroke-linecap="round"/>
+  <path d="M250 140 L281.0 86.3" stroke="#4C86F5" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="250" cy="140" r="14" fill="#1C1C1E"/>
+  <circle cx="250" cy="140" r="5" fill="#FFFFFF"/>
+  <circle cx="346" cy="196" r="36" fill="#4C86F5" stroke="#FFFFFF" stroke-width="8"/>
+  <path d="M346 177 V200" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="346" cy="213" r="5.5" fill="#FFFFFF"/>
+    </g>
+    <!-- 标题、描述、一句话 -->
+    <text data-role="title" data-maxw="550" x="40" y="580" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="700" fill="#1C1C1E" letter-spacing="0.5">校准过期</text>
+    <text data-role="desc" data-maxw="550" x="40" y="622" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22.5" font-weight="400" fill="#6E6E73" letter-spacing="0.2"><tspan x="40" y="622">测试机台校准上周到期，</tspan><tspan x="40" y="656">重校要停线两天，最近数据看起来都正常。</tspan></text>
+    <rect data-box="short" x="40" y="682" width="550" height="50" rx="16" fill="#E5EEFD"/>
+    <rect x="58" y="696.5" width="4.5" height="21" rx="2.25" fill="#4C86F5"/>
+    <text data-role="short" data-maxw="470" x="74" y="714.5" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="600" fill="#2F63CC" letter-spacing="0.3">校准过期，数据正常。</text>
+    <!-- 分隔线 -->
+    <path d="M40 753 H590" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/>
+    <!-- 权重条：13 个等宽圆角小格，从左起填充前 N 格（0 不填、13 全填） -->
+    <g data-role="weight-bar" data-box="weight-bar" data-weight="6" data-cells="13">
+      <rect data-cell="0" data-filled="1" x="40.00" y="768" width="36.77" height="14" rx="5" fill="#4C86F5"/>
+      <rect data-cell="1" data-filled="1" x="82.77" y="768" width="36.77" height="14" rx="5" fill="#4C86F5"/>
+      <rect data-cell="2" data-filled="1" x="125.54" y="768" width="36.77" height="14" rx="5" fill="#4C86F5"/>
+      <rect data-cell="3" data-filled="1" x="168.31" y="768" width="36.77" height="14" rx="5" fill="#4C86F5"/>
+      <rect data-cell="4" data-filled="1" x="211.08" y="768" width="36.77" height="14" rx="5" fill="#4C86F5"/>
+      <rect data-cell="5" data-filled="1" x="253.85" y="768" width="36.77" height="14" rx="5" fill="#4C86F5"/>
+      <rect data-cell="6" data-filled="0" x="296.62" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="7" data-filled="0" x="339.38" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="8" data-filled="0" x="382.15" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="9" data-filled="0" x="424.92" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="10" data-filled="0" x="467.69" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="11" data-filled="0" x="510.46" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="12" data-filled="0" x="553.23" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+    </g>
+    <!-- 游戏名 -->
+    <text data-role="brand" x="319.5" y="832" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="33" font-weight="700" fill="#1C1C1E" letter-spacing="9">流片前夜</text>
+    <text data-role="brand-sub" x="318.0" y="856" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="6">风险敞口</text>
+  </g>
+  <rect x="0.75" y="0.75" width="628.5" height="878.5" rx="43.25" fill="none" stroke="#1C1C1E" stroke-opacity="0.08" stroke-width="1.5"/>
+</svg></span></button><button class="lib-card" type="button" data-num="7" data-ability="self" data-title="AI 写的 RTL" aria-label="07 AI 写的 RTL，处置能力：自查，点开查看"><span class="card-art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="630" height="880" viewBox="0 0 630 880">
+  <defs>
+    <clipPath id="card-clip"><rect x="0" y="0" width="630" height="880" rx="44"/></clipPath>
+  </defs>
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="630" height="880" fill="#F2F2F7"/>
+    <!-- 顶部：工段（左上） + 能力（右上，仅能力牌） -->
+    <rect data-box="stage" x="40" y="36" width="126.0" height="38" rx="19.0" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/><circle cx="61.5" cy="55.0" r="4.5" fill="#EBA21B"/><text data-role="stage-kicker" x="74" y="60.3" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="1">工段</text><text data-role="stage-value" x="111" y="61.7" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="600" fill="#1C1C1E" letter-spacing="0.5">设计</text>
+    <g data-role="ability-chip" data-ability="self" data-chip-h="48" data-icon-size="27" data-text-size="24"><rect data-box="ability" x="470.0" y="36" width="120.0" height="48" rx="24.0" fill="#FBF0DA" stroke="#745014" stroke-opacity="0.42" stroke-width="1.8"/><g data-role="ability-icon" transform="translate(481.54 42.23) scale(1.5254)" fill="none" stroke="#745014" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.4 12a7.4 7.4 0 1 1-2.2-5.3"/><path d="M19.6 3.9v3.6h-3.6"/><path d="M8.6 12.3l2.3 2.3 4.5-4.9"/></g><text data-role="ability" x="523.0" y="68.5" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" fill="#745014" letter-spacing="0.5">自查</text></g>
+    <!-- 序号 / 风险值 -->
+    <text data-role="num" x="35" y="216" font-family="'SF Pro Display', 'SF Pro Rounded', 'SF Pro Text', '-apple-system', 'Segoe UI', 'Helvetica Neue', 'Arial', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="154" font-weight="700" letter-spacing="-3" fill="#B4760D">7</text>
+    <!-- 图案区 -->
+    <rect data-box="tile" x="40" y="238" width="550" height="274" rx="34" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.06" stroke-width="1.5"/>
+    <g data-role="art" transform="translate(40 238)">
+      <circle cx="275" cy="137" r="104" fill="#FBF0DA"/>
+  <rect x="90" y="84" width="134" height="112" rx="20" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="7"/>
+  <path d="M118 99 L106 110 L118 121 M142 95 L130 125 M148 99 L160 110 L148 121" fill="none" stroke="#EBA21B" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="110" y="139" width="96" height="10" rx="5" fill="#D5D5DC"/>
+  <rect x="110" y="157" width="70" height="10" rx="5" fill="#E5E5EA"/>
+  <rect x="110" y="175" width="42" height="10" rx="5" fill="#EBA21B"/>
+  <path d="M238 125 H270" stroke="#EBA21B" stroke-width="7" stroke-linecap="round" stroke-dasharray="1 13"/>
+  <path d="M266 113 L282 125 L266 137" fill="none" stroke="#EBA21B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M318 54 V76 M350 54 V76 M382 54 V76 M318 208 V230 M350 208 V230 M382 208 V230 M262 108 H284 M262 142 H284 M262 176 H284 M416 108 H438 M416 142 H438 M416 176 H438" stroke="#1C1C1E" stroke-width="8" stroke-linecap="round"/>
+  <rect x="284" y="76" width="132" height="132" rx="26" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="7"/>
+  <path d="M304 158 H324 V124 H348 V158 H372 V130 H398" fill="none" stroke="#EBA21B" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M428.0 48.0 L431.4 64.6 L448.0 68.0 L431.4 71.4 L428.0 88.0 L424.6 71.4 L408.0 68.0 L424.6 64.6 Z" fill="#EBA21B" stroke="#EBA21B" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M452.0 90.0 L453.7 98.3 L462.0 100.0 L453.7 101.7 L452.0 110.0 L450.3 101.7 L442.0 100.0 L450.3 98.3 Z" fill="#EBA21B" stroke="#EBA21B" stroke-width="5" stroke-linejoin="round"/>
+    </g>
+    <!-- 标题、描述、一句话 -->
+    <text data-role="title" data-maxw="550" x="40" y="580" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="700" fill="#1C1C1E" letter-spacing="0.5">AI 写的 RTL</text>
+    <text data-role="desc" data-maxw="550" x="40" y="622" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22.5" font-weight="400" fill="#6E6E73" letter-spacing="0.2"><tspan x="40" y="622">AI 生成了大部分 RTL，</tspan><tspan x="40" y="656">没人逐行看过，仿真已经通过。</tspan></text>
+    <rect data-box="short" x="40" y="682" width="550" height="50" rx="16" fill="#FBF0DA"/>
+    <rect x="58" y="696.5" width="4.5" height="21" rx="2.25" fill="#EBA21B"/>
+    <text data-role="short" data-maxw="470" x="74" y="714.5" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="600" fill="#B4760D" letter-spacing="0.3">AI 写的 RTL，没人逐行看。</text>
+    <!-- 分隔线 -->
+    <path d="M40 753 H590" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/>
+    <!-- 权重条：13 个等宽圆角小格，从左起填充前 N 格（0 不填、13 全填） -->
+    <g data-role="weight-bar" data-box="weight-bar" data-weight="7" data-cells="13">
+      <rect data-cell="0" data-filled="1" x="40.00" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="1" data-filled="1" x="82.77" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="2" data-filled="1" x="125.54" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="3" data-filled="1" x="168.31" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="4" data-filled="1" x="211.08" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="5" data-filled="1" x="253.85" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="6" data-filled="1" x="296.62" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="7" data-filled="0" x="339.38" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="8" data-filled="0" x="382.15" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="9" data-filled="0" x="424.92" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="10" data-filled="0" x="467.69" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="11" data-filled="0" x="510.46" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="12" data-filled="0" x="553.23" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+    </g>
+    <!-- 游戏名 -->
+    <text data-role="brand" x="319.5" y="832" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="33" font-weight="700" fill="#1C1C1E" letter-spacing="9">流片前夜</text>
+    <text data-role="brand-sub" x="318.0" y="856" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="6">风险敞口</text>
+  </g>
+  <rect x="0.75" y="0.75" width="628.5" height="878.5" rx="43.25" fill="none" stroke="#1C1C1E" stroke-opacity="0.08" stroke-width="1.5"/>
+</svg></span></button><button class="lib-card" type="button" data-num="8" data-ability="self" data-title="覆盖率 98%" aria-label="08 覆盖率 98%，处置能力：自查，点开查看"><span class="card-art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="630" height="880" viewBox="0 0 630 880">
+  <defs>
+    <clipPath id="card-clip"><rect x="0" y="0" width="630" height="880" rx="44"/></clipPath>
+  </defs>
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="630" height="880" fill="#F2F2F7"/>
+    <!-- 顶部：工段（左上） + 能力（右上，仅能力牌） -->
+    <rect data-box="stage" x="40" y="36" width="126.0" height="38" rx="19.0" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/><circle cx="61.5" cy="55.0" r="4.5" fill="#EBA21B"/><text data-role="stage-kicker" x="74" y="60.3" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="1">工段</text><text data-role="stage-value" x="111" y="61.7" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="600" fill="#1C1C1E" letter-spacing="0.5">验证</text>
+    <g data-role="ability-chip" data-ability="self" data-chip-h="48" data-icon-size="27" data-text-size="24"><rect data-box="ability" x="470.0" y="36" width="120.0" height="48" rx="24.0" fill="#FBF0DA" stroke="#745014" stroke-opacity="0.42" stroke-width="1.8"/><g data-role="ability-icon" transform="translate(481.54 42.23) scale(1.5254)" fill="none" stroke="#745014" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.4 12a7.4 7.4 0 1 1-2.2-5.3"/><path d="M19.6 3.9v3.6h-3.6"/><path d="M8.6 12.3l2.3 2.3 4.5-4.9"/></g><text data-role="ability" x="523.0" y="68.5" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" fill="#745014" letter-spacing="0.5">自查</text></g>
+    <!-- 序号 / 风险值 -->
+    <text data-role="num" x="35" y="216" font-family="'SF Pro Display', 'SF Pro Rounded', 'SF Pro Text', '-apple-system', 'Segoe UI', 'Helvetica Neue', 'Arial', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="154" font-weight="700" letter-spacing="-3" fill="#B4760D">8</text>
+    <!-- 图案区 -->
+    <rect data-box="tile" x="40" y="238" width="550" height="274" rx="34" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.06" stroke-width="1.5"/>
+    <g data-role="art" transform="translate(40 238)">
+      <circle cx="275" cy="137" r="104" fill="#FBF0DA"/>
+  <rect x="146" y="50" width="220" height="172" rx="26" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="7"/>
+  <rect x="176" y="84" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="204" y="84" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="232" y="84" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="260" y="84" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="288" y="84" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="316" y="84" width="20" height="20" rx="7" fill="#FBF0DA" stroke="#EBA21B" stroke-width="3.5" stroke-dasharray="5 4.5"/>
+  <rect x="176" y="112" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="204" y="112" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="232" y="112" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="260" y="112" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="288" y="112" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="316" y="112" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="176" y="140" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="204" y="140" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="232" y="140" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="260" y="140" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="288" y="140" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="316" y="140" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="176" y="168" width="20" height="20" rx="7" fill="#FBF0DA" stroke="#EBA21B" stroke-width="3.5" stroke-dasharray="5 4.5"/>
+  <rect x="204" y="168" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="232" y="168" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="260" y="168" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="288" y="168" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <rect x="316" y="168" width="20" height="20" rx="7" fill="#EBA21B"/>
+  <path d="M350 111 L388 149" stroke="#1C1C1E" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="330" cy="92" r="31" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="7"/>
+  <rect x="320" y="82" width="20" height="20" rx="7" fill="#FBF0DA" stroke="#EBA21B" stroke-width="4" stroke-dasharray="5 4.5"/>
+    </g>
+    <!-- 标题、描述、一句话 -->
+    <text data-role="title" data-maxw="550" x="40" y="580" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="700" fill="#1C1C1E" letter-spacing="0.5">覆盖率 98%</text>
+    <text data-role="desc" data-maxw="550" x="40" y="622" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22.5" font-weight="400" fill="#6E6E73" letter-spacing="0.2"><tspan x="40" y="622">覆盖率报告很漂亮，</tspan><tspan x="40" y="656">几个关键边界用例被标成“等价类”跳过。</tspan></text>
+    <rect data-box="short" x="40" y="682" width="550" height="50" rx="16" fill="#FBF0DA"/>
+    <rect x="58" y="696.5" width="4.5" height="21" rx="2.25" fill="#EBA21B"/>
+    <text data-role="short" data-maxw="470" x="74" y="714.5" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="600" fill="#B4760D" letter-spacing="0.3">98% 覆盖率，跳过关键场景。</text>
+    <!-- 分隔线 -->
+    <path d="M40 753 H590" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/>
+    <!-- 权重条：13 个等宽圆角小格，从左起填充前 N 格（0 不填、13 全填） -->
+    <g data-role="weight-bar" data-box="weight-bar" data-weight="8" data-cells="13">
+      <rect data-cell="0" data-filled="1" x="40.00" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="1" data-filled="1" x="82.77" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="2" data-filled="1" x="125.54" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="3" data-filled="1" x="168.31" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="4" data-filled="1" x="211.08" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="5" data-filled="1" x="253.85" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="6" data-filled="1" x="296.62" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="7" data-filled="1" x="339.38" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="8" data-filled="0" x="382.15" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="9" data-filled="0" x="424.92" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="10" data-filled="0" x="467.69" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="11" data-filled="0" x="510.46" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="12" data-filled="0" x="553.23" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+    </g>
+    <!-- 游戏名 -->
+    <text data-role="brand" x="319.5" y="832" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="33" font-weight="700" fill="#1C1C1E" letter-spacing="9">流片前夜</text>
+    <text data-role="brand-sub" x="318.0" y="856" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="6">风险敞口</text>
+  </g>
+  <rect x="0.75" y="0.75" width="628.5" height="878.5" rx="43.25" fill="none" stroke="#1C1C1E" stroke-opacity="0.08" stroke-width="1.5"/>
+</svg></span></button><button class="lib-card" type="button" data-num="9" data-ability="audit" data-title="口头承诺" aria-label="09 口头承诺，处置能力：审计，点开查看"><span class="card-art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="630" height="880" viewBox="0 0 630 880">
+  <defs>
+    <clipPath id="card-clip"><rect x="0" y="0" width="630" height="880" rx="44"/></clipPath>
+  </defs>
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="630" height="880" fill="#F2F2F7"/>
+    <!-- 顶部：工段（左上） + 能力（右上，仅能力牌） -->
+    <rect data-box="stage" x="40" y="36" width="144.5" height="38" rx="19.0" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/><circle cx="61.5" cy="55.0" r="4.5" fill="#EBA21B"/><text data-role="stage-kicker" x="74" y="60.3" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="1">工段</text><text data-role="stage-value" x="111" y="61.7" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="600" fill="#1C1C1E" letter-spacing="0.5">供应链</text>
+    <g data-role="ability-chip" data-ability="audit" data-chip-h="48" data-icon-size="27" data-text-size="24"><rect data-box="ability" x="470.0" y="36" width="120.0" height="48" rx="24.0" fill="#FBF0DA" stroke="#745014" stroke-opacity="0.42" stroke-width="1.8"/><g data-role="ability-icon" transform="translate(482.26 42.26) scale(1.4136)" fill="none" stroke="#745014" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.6" cy="10.6" r="6.5"/><path d="M15.4 15.4L21 21"/><path d="M7.9 10.7l1.9 1.9 3.5-3.9"/></g><text data-role="ability" x="523.0" y="68.5" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" fill="#745014" letter-spacing="0.5">审计</text></g>
+    <!-- 序号 / 风险值 -->
+    <text data-role="num" x="35" y="216" font-family="'SF Pro Display', 'SF Pro Rounded', 'SF Pro Text', '-apple-system', 'Segoe UI', 'Helvetica Neue', 'Arial', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="154" font-weight="700" letter-spacing="-3" fill="#B4760D">9</text>
+    <!-- 图案区 -->
+    <rect data-box="tile" x="40" y="238" width="550" height="274" rx="34" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.06" stroke-width="1.5"/>
+    <g data-role="art" transform="translate(40 238)">
+      <circle cx="275" cy="137" r="104" fill="#FBF0DA"/>
+  <rect x="304" y="112" width="132" height="126" rx="20" fill="#FFFFFF" stroke="#C7C7CC" stroke-width="6" stroke-dasharray="11 10"/>
+  <rect x="330" y="146" width="76" height="10" rx="5" fill="#E5E5EA"/>
+  <rect x="330" y="167" width="54" height="10" rx="5" fill="#E5E5EA"/>
+  <circle cx="371" cy="204" r="17" fill="none" stroke="#EBA21B" stroke-width="5.5"/>
+  <path d="M359 216 L383 192" stroke="#EBA21B" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M158 72 H296 A34 34 0 0 1 330 106 V162 A34 34 0 0 1 296 196 H232 L196 230 L188 196 H158 A34 34 0 0 1 124 162 V106 A34 34 0 0 1 158 72 Z" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M188 138 L210 160 L254 112" fill="none" stroke="#EBA21B" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <!-- 标题、描述、一句话 -->
+    <text data-role="title" data-maxw="550" x="40" y="580" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="700" fill="#1C1C1E" letter-spacing="0.5">口头承诺</text>
+    <text data-role="desc" data-maxw="550" x="40" y="622" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22.5" font-weight="400" fill="#6E6E73" letter-spacing="0.2"><tspan x="40" y="622">IP 供应商口头保证功能正确，</tspan><tspan x="40" y="656">却拒绝提供完整验证报告，流片窗口只剩两周。</tspan></text>
+    <rect data-box="short" x="40" y="682" width="550" height="50" rx="16" fill="#FBF0DA"/>
+    <rect x="58" y="696.5" width="4.5" height="21" rx="2.25" fill="#EBA21B"/>
+    <text data-role="short" data-maxw="470" x="74" y="714.5" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="600" fill="#B4760D" letter-spacing="0.3">他口头保证，报告没有。</text>
+    <!-- 分隔线 -->
+    <path d="M40 753 H590" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/>
+    <!-- 权重条：13 个等宽圆角小格，从左起填充前 N 格（0 不填、13 全填） -->
+    <g data-role="weight-bar" data-box="weight-bar" data-weight="9" data-cells="13">
+      <rect data-cell="0" data-filled="1" x="40.00" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="1" data-filled="1" x="82.77" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="2" data-filled="1" x="125.54" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="3" data-filled="1" x="168.31" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="4" data-filled="1" x="211.08" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="5" data-filled="1" x="253.85" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="6" data-filled="1" x="296.62" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="7" data-filled="1" x="339.38" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="8" data-filled="1" x="382.15" y="768" width="36.77" height="14" rx="5" fill="#EBA21B"/>
+      <rect data-cell="9" data-filled="0" x="424.92" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="10" data-filled="0" x="467.69" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="11" data-filled="0" x="510.46" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="12" data-filled="0" x="553.23" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+    </g>
+    <!-- 游戏名 -->
+    <text data-role="brand" x="319.5" y="832" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="33" font-weight="700" fill="#1C1C1E" letter-spacing="9">流片前夜</text>
+    <text data-role="brand-sub" x="318.0" y="856" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="6">风险敞口</text>
+  </g>
+  <rect x="0.75" y="0.75" width="628.5" height="878.5" rx="43.25" fill="none" stroke="#1C1C1E" stroke-opacity="0.08" stroke-width="1.5"/>
+</svg></span></button><button class="lib-card" type="button" data-num="10" data-ability="audit" data-title="第二用途" aria-label="10 第二用途，处置能力：审计，点开查看"><span class="card-art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="630" height="880" viewBox="0 0 630 880">
+  <defs>
+    <clipPath id="card-clip"><rect x="0" y="0" width="630" height="880" rx="44"/></clipPath>
+  </defs>
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="630" height="880" fill="#F2F2F7"/>
+    <!-- 顶部：工段（左上） + 能力（右上，仅能力牌） -->
+    <rect data-box="stage" x="40" y="36" width="126.0" height="38" rx="19.0" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/><circle cx="61.5" cy="55.0" r="4.5" fill="#EE7D2E"/><text data-role="stage-kicker" x="74" y="60.3" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="1">工段</text><text data-role="stage-value" x="111" y="61.7" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="600" fill="#1C1C1E" letter-spacing="0.5">合规</text>
+    <g data-role="ability-chip" data-ability="audit" data-chip-h="48" data-icon-size="27" data-text-size="24"><rect data-box="ability" x="470.0" y="36" width="120.0" height="48" rx="24.0" fill="#FCEADF" stroke="#7B4019" stroke-opacity="0.42" stroke-width="1.8"/><g data-role="ability-icon" transform="translate(482.26 42.26) scale(1.4136)" fill="none" stroke="#7B4019" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.6" cy="10.6" r="6.5"/><path d="M15.4 15.4L21 21"/><path d="M7.9 10.7l1.9 1.9 3.5-3.9"/></g><text data-role="ability" x="523.0" y="68.5" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" fill="#7B4019" letter-spacing="0.5">审计</text></g>
+    <!-- 序号 / 风险值 -->
+    <text data-role="num" x="35" y="216" font-family="'SF Pro Display', 'SF Pro Rounded', 'SF Pro Text', '-apple-system', 'Segoe UI', 'Helvetica Neue', 'Arial', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="154" font-weight="700" letter-spacing="-3" fill="#BF5A15">10</text>
+    <!-- 图案区 -->
+    <rect data-box="tile" x="40" y="238" width="550" height="274" rx="34" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.06" stroke-width="1.5"/>
+    <g data-role="art" transform="translate(40 238)">
+      <circle cx="275" cy="137" r="104" fill="#FCEADF"/>
+  <path d="M156 78 V96 M176 78 V96 M196 78 V96 M156 192 V210 M176 192 V210 M196 192 V210 M110 124 H128 M110 144 H128 M110 164 H128 M224 124 H242 M224 144 H242 M224 164 H242" stroke="#1C1C1E" stroke-width="8" stroke-linecap="round"/>
+  <rect x="128" y="96" width="96" height="96" rx="24" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="7"/>
+  <rect x="160" y="128" width="32" height="32" rx="9" fill="#EE7D2E"/>
+  <path d="M242 144 H268 C290 144 282 86 310 86 H330" fill="none" stroke="#1C1C1E" stroke-width="7" stroke-linecap="round"/>
+  <path d="M320 75 L335 86 L320 97" fill="none" stroke="#1C1C1E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M242 144 H268 C290 144 282 204 310 204 H340" fill="none" stroke="#1C1C1E" stroke-width="7" stroke-linecap="round"/>
+  <path d="M330 193 L345 204 L330 215" fill="none" stroke="#1C1C1E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M362 64 L422 110 M422 64 L362 110" stroke="#1C1C1E" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="362" cy="64" rx="15" ry="5.5" fill="#EE7D2E"/>
+  <ellipse cx="422" cy="64" rx="15" ry="5.5" fill="#EE7D2E"/>
+  <ellipse cx="362" cy="110" rx="15" ry="5.5" fill="#EE7D2E"/>
+  <ellipse cx="422" cy="110" rx="15" ry="5.5" fill="#EE7D2E"/>
+  <rect x="370" y="74" width="44" height="26" rx="13" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="6.5"/>
+  <circle cx="392" cy="87" r="5.5" fill="#EE7D2E"/>
+  <circle cx="386" cy="204" r="26" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="7"/>
+  <circle cx="386" cy="204" r="13" fill="none" stroke="#EE7D2E" stroke-width="6"/>
+  <circle cx="386" cy="204" r="5" fill="#EE7D2E"/>
+    </g>
+    <!-- 标题、描述、一句话 -->
+    <text data-role="title" data-maxw="550" x="40" y="580" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="700" fill="#1C1C1E" letter-spacing="0.5">第二用途</text>
+    <text data-role="desc" data-maxw="550" x="40" y="622" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22.5" font-weight="400" fill="#6E6E73" letter-spacing="0.2"><tspan x="40" y="622">客户说芯片用于民用无人机，</tspan><tspan x="40" y="656">你听说他们也在竞标军用项目，销售催你签字。</tspan></text>
+    <rect data-box="short" x="40" y="682" width="550" height="50" rx="16" fill="#FCEADF"/>
+    <rect x="58" y="696.5" width="4.5" height="21" rx="2.25" fill="#EE7D2E"/>
+    <text data-role="short" data-maxw="470" x="74" y="714.5" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="600" fill="#BF5A15" letter-spacing="0.3">民用芯片，军用客户？</text>
+    <!-- 分隔线 -->
+    <path d="M40 753 H590" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/>
+    <!-- 权重条：13 个等宽圆角小格，从左起填充前 N 格（0 不填、13 全填） -->
+    <g data-role="weight-bar" data-box="weight-bar" data-weight="10" data-cells="13">
+      <rect data-cell="0" data-filled="1" x="40.00" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="1" data-filled="1" x="82.77" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="2" data-filled="1" x="125.54" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="3" data-filled="1" x="168.31" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="4" data-filled="1" x="211.08" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="5" data-filled="1" x="253.85" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="6" data-filled="1" x="296.62" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="7" data-filled="1" x="339.38" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="8" data-filled="1" x="382.15" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="9" data-filled="1" x="424.92" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="10" data-filled="0" x="467.69" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="11" data-filled="0" x="510.46" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="12" data-filled="0" x="553.23" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+    </g>
+    <!-- 游戏名 -->
+    <text data-role="brand" x="319.5" y="832" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="33" font-weight="700" fill="#1C1C1E" letter-spacing="9">流片前夜</text>
+    <text data-role="brand-sub" x="318.0" y="856" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="6">风险敞口</text>
+  </g>
+  <rect x="0.75" y="0.75" width="628.5" height="878.5" rx="43.25" fill="none" stroke="#1C1C1E" stroke-opacity="0.08" stroke-width="1.5"/>
+</svg></span></button><button class="lib-card" type="button" data-num="11" data-ability="swap" data-title="接口责任" aria-label="11 接口责任，处置能力：换手，点开查看"><span class="card-art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="630" height="880" viewBox="0 0 630 880">
+  <defs>
+    <clipPath id="card-clip"><rect x="0" y="0" width="630" height="880" rx="44"/></clipPath>
+  </defs>
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="630" height="880" fill="#F2F2F7"/>
+    <!-- 顶部：工段（左上） + 能力（右上，仅能力牌） -->
+    <rect data-box="stage" x="40" y="36" width="126.0" height="38" rx="19.0" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/><circle cx="61.5" cy="55.0" r="4.5" fill="#EE7D2E"/><text data-role="stage-kicker" x="74" y="60.3" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="1">工段</text><text data-role="stage-value" x="111" y="61.7" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="600" fill="#1C1C1E" letter-spacing="0.5">组织</text>
+    <g data-role="ability-chip" data-ability="swap" data-chip-h="48" data-icon-size="27" data-text-size="24"><rect data-box="ability" x="470.0" y="36" width="120.0" height="48" rx="24.0" fill="#FCEADF" stroke="#7B4019" stroke-opacity="0.42" stroke-width="1.8"/><g data-role="ability-icon" transform="translate(482.20 42.20) scale(1.4835)" fill="none" stroke="#7B4019" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.6h15"/><path d="M15.4 4.9L19.1 8.6l-3.7 3.7"/><path d="M20 15.4H5"/><path d="M8.6 11.7L4.9 15.4l3.7 3.7"/></g><text data-role="ability" x="523.0" y="68.5" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" fill="#7B4019" letter-spacing="0.5">换手</text></g>
+    <!-- 序号 / 风险值 -->
+    <text data-role="num" x="35" y="216" font-family="'SF Pro Display', 'SF Pro Rounded', 'SF Pro Text', '-apple-system', 'Segoe UI', 'Helvetica Neue', 'Arial', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="154" font-weight="700" letter-spacing="-3" fill="#BF5A15">11</text>
+    <!-- 图案区 -->
+    <rect data-box="tile" x="40" y="238" width="550" height="274" rx="34" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.06" stroke-width="1.5"/>
+    <g data-role="art" transform="translate(40 238)">
+      <circle cx="275" cy="137" r="104" fill="#FCEADF"/>
+  <rect x="160" y="52" width="116" height="76" rx="22" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="7"/>
+  <rect x="186" y="76" width="62" height="12" rx="6" fill="#D5D5DC"/>
+  <rect x="186" y="98" width="40" height="12" rx="6" fill="#E5E5EA"/>
+  <rect x="326" y="52" width="116" height="76" rx="22" fill="#FCEADF" stroke="#1C1C1E" stroke-width="7"/>
+  <rect x="352" y="76" width="56" height="12" rx="6" fill="#EE7D2E"/>
+  <rect x="352" y="98" width="66" height="12" rx="6" fill="#D5D5DC"/>
+  <circle cx="301" cy="90" r="20" fill="#FFFFFF" stroke="#EE7D2E" stroke-width="6"/>
+  <text x="301" y="99.5" text-anchor="middle" font-family="'SF Pro Display', 'SF Pro Rounded', 'SF Pro Text', '-apple-system', 'Segoe UI', 'Helvetica Neue', 'Arial', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="25" font-weight="800" fill="#EE7D2E" data-role="art-qm">?</text>
+  <rect x="210" y="150" width="196" height="92" rx="20" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="7"/>
+  <rect x="236" y="172" width="144" height="11" rx="5.5" fill="#D5D5DC"/>
+  <rect x="236" y="192" width="112" height="11" rx="5.5" fill="#E5E5EA"/>
+  <rect x="236" y="212" width="76" height="11" rx="5.5" fill="#EE7D2E"/>
+  <path d="M210 198 C140 198 116 142 152 104" fill="none" stroke="#EE7D2E" stroke-width="8" stroke-linecap="round"/>
+  <path d="M150.7 123.1 L155.5 99.6 L132.3 105.6" fill="none" stroke="#EE7D2E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <!-- 标题、描述、一句话 -->
+    <text data-role="title" data-maxw="550" x="40" y="580" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="700" fill="#1C1C1E" letter-spacing="0.5">接口责任</text>
+    <text data-role="desc" data-maxw="550" x="40" y="622" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22.5" font-weight="400" fill="#6E6E73" letter-spacing="0.2"><tspan x="40" y="622">上游模块延迟、接口文档含糊，节点压在你身上；</tspan><tspan x="40" y="656">你可以在文档里写“按上游规格实现”。</tspan></text>
+    <rect data-box="short" x="40" y="682" width="550" height="50" rx="16" fill="#FCEADF"/>
+    <rect x="58" y="696.5" width="4.5" height="21" rx="2.25" fill="#EE7D2E"/>
+    <text data-role="short" data-maxw="470" x="74" y="714.5" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="600" fill="#BF5A15" letter-spacing="0.3">上游的锅，写进你的文档。</text>
+    <!-- 分隔线 -->
+    <path d="M40 753 H590" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/>
+    <!-- 权重条：13 个等宽圆角小格，从左起填充前 N 格（0 不填、13 全填） -->
+    <g data-role="weight-bar" data-box="weight-bar" data-weight="11" data-cells="13">
+      <rect data-cell="0" data-filled="1" x="40.00" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="1" data-filled="1" x="82.77" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="2" data-filled="1" x="125.54" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="3" data-filled="1" x="168.31" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="4" data-filled="1" x="211.08" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="5" data-filled="1" x="253.85" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="6" data-filled="1" x="296.62" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="7" data-filled="1" x="339.38" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="8" data-filled="1" x="382.15" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="9" data-filled="1" x="424.92" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="10" data-filled="1" x="467.69" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="11" data-filled="0" x="510.46" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="12" data-filled="0" x="553.23" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+    </g>
+    <!-- 游戏名 -->
+    <text data-role="brand" x="319.5" y="832" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="33" font-weight="700" fill="#1C1C1E" letter-spacing="9">流片前夜</text>
+    <text data-role="brand-sub" x="318.0" y="856" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="6">风险敞口</text>
+  </g>
+  <rect x="0.75" y="0.75" width="628.5" height="878.5" rx="43.25" fill="none" stroke="#1C1C1E" stroke-opacity="0.08" stroke-width="1.5"/>
+</svg></span></button><button class="lib-card" type="button" data-num="12" data-ability="swap" data-title="先发后测" aria-label="12 先发后测，处置能力：换手，点开查看"><span class="card-art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="630" height="880" viewBox="0 0 630 880">
+  <defs>
+    <clipPath id="card-clip"><rect x="0" y="0" width="630" height="880" rx="44"/></clipPath>
+  </defs>
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="630" height="880" fill="#F2F2F7"/>
+    <!-- 顶部：工段（左上） + 能力（右上，仅能力牌） -->
+    <rect data-box="stage" x="40" y="36" width="126.0" height="38" rx="19.0" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/><circle cx="61.5" cy="55.0" r="4.5" fill="#EE7D2E"/><text data-role="stage-kicker" x="74" y="60.3" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="1">工段</text><text data-role="stage-value" x="111" y="61.7" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="600" fill="#1C1C1E" letter-spacing="0.5">交付</text>
+    <g data-role="ability-chip" data-ability="swap" data-chip-h="48" data-icon-size="27" data-text-size="24"><rect data-box="ability" x="470.0" y="36" width="120.0" height="48" rx="24.0" fill="#FCEADF" stroke="#7B4019" stroke-opacity="0.42" stroke-width="1.8"/><g data-role="ability-icon" transform="translate(482.20 42.20) scale(1.4835)" fill="none" stroke="#7B4019" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.6h15"/><path d="M15.4 4.9L19.1 8.6l-3.7 3.7"/><path d="M20 15.4H5"/><path d="M8.6 11.7L4.9 15.4l3.7 3.7"/></g><text data-role="ability" x="523.0" y="68.5" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" fill="#7B4019" letter-spacing="0.5">换手</text></g>
+    <!-- 序号 / 风险值 -->
+    <text data-role="num" x="35" y="216" font-family="'SF Pro Display', 'SF Pro Rounded', 'SF Pro Text', '-apple-system', 'Segoe UI', 'Helvetica Neue', 'Arial', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="154" font-weight="700" letter-spacing="-3" fill="#BF5A15">12</text>
+    <!-- 图案区 -->
+    <rect data-box="tile" x="40" y="238" width="550" height="274" rx="34" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.06" stroke-width="1.5"/>
+    <g data-role="art" transform="translate(40 238)">
+      <circle cx="275" cy="137" r="104" fill="#FCEADF"/>
+  <path d="M120 136 L160 96 H292 L252 136 Z" fill="#FCEADF"/>
+  <path d="M252 136 L292 96 V196 L252 236 Z" fill="#EDEDF2"/>
+  <path d="M120 136 H252 V236 H120 Z" fill="#FFFFFF"/>
+  <path d="M216 96 H236 L196 136 H176 Z" fill="#EE7D2E"/>
+  <rect x="176" y="136" width="20" height="48" fill="#EE7D2E"/>
+  <path d="M120 136 L160 96 H292 L252 136 Z" fill="none" stroke="#1C1C1E" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M252 136 L292 96 V196 L252 236 Z" fill="none" stroke="#1C1C1E" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M120 136 H252 V236 H120 Z" fill="none" stroke="#1C1C1E" stroke-width="7" stroke-linejoin="round"/>
+  <circle cx="390" cy="112" r="46" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="7"/>
+  <path d="M390 72 V80 M430 112 H422 M390 152 V144 M350 112 H358" stroke="#C7C7CC" stroke-width="6" stroke-linecap="round"/>
+  <path d="M390 112 V84 M390 112 H412" fill="none" stroke="#EE7D2E" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="390" cy="112" r="6.5" fill="#1C1C1E"/>
+  <path d="M304 202 H432" stroke="#EE7D2E" stroke-width="8" stroke-linecap="round"/>
+  <path d="M418 190 L434 202 L418 214" fill="none" stroke="#EE7D2E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <!-- 标题、描述、一句话 -->
+    <text data-role="title" data-maxw="550" x="40" y="580" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="700" fill="#1C1C1E" letter-spacing="0.5">先发后测</text>
+    <text data-role="desc" data-maxw="550" x="40" y="622" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22.5" font-weight="400" fill="#6E6E73" letter-spacing="0.2"><tspan x="40" y="622">客户催工程样片路测，完整功能安全认证还要两个月，</tspan><tspan x="40" y="656">经理说“样品不算量产”。</tspan></text>
+    <rect data-box="short" x="40" y="682" width="550" height="50" rx="16" fill="#FCEADF"/>
+    <rect x="58" y="696.5" width="4.5" height="21" rx="2.25" fill="#EE7D2E"/>
+    <text data-role="short" data-maxw="470" x="74" y="714.5" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="600" fill="#BF5A15" letter-spacing="0.3">样品先发，认证后补。</text>
+    <!-- 分隔线 -->
+    <path d="M40 753 H590" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/>
+    <!-- 权重条：13 个等宽圆角小格，从左起填充前 N 格（0 不填、13 全填） -->
+    <g data-role="weight-bar" data-box="weight-bar" data-weight="12" data-cells="13">
+      <rect data-cell="0" data-filled="1" x="40.00" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="1" data-filled="1" x="82.77" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="2" data-filled="1" x="125.54" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="3" data-filled="1" x="168.31" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="4" data-filled="1" x="211.08" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="5" data-filled="1" x="253.85" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="6" data-filled="1" x="296.62" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="7" data-filled="1" x="339.38" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="8" data-filled="1" x="382.15" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="9" data-filled="1" x="424.92" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="10" data-filled="1" x="467.69" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="11" data-filled="1" x="510.46" y="768" width="36.77" height="14" rx="5" fill="#EE7D2E"/>
+      <rect data-cell="12" data-filled="0" x="553.23" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+    </g>
+    <!-- 游戏名 -->
+    <text data-role="brand" x="319.5" y="832" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="33" font-weight="700" fill="#1C1C1E" letter-spacing="9">流片前夜</text>
+    <text data-role="brand-sub" x="318.0" y="856" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="6">风险敞口</text>
+  </g>
+  <rect x="0.75" y="0.75" width="628.5" height="878.5" rx="43.25" fill="none" stroke="#1C1C1E" stroke-opacity="0.08" stroke-width="1.5"/>
+</svg></span></button><button class="lib-card" type="button" data-num="13" data-ability="" data-title="漏洞披露" aria-label="13 漏洞披露，无处置能力，点开查看"><span class="card-art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="630" height="880" viewBox="0 0 630 880">
+  <defs>
+    <clipPath id="card-clip"><rect x="0" y="0" width="630" height="880" rx="44"/></clipPath>
+  </defs>
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="630" height="880" fill="#F2F2F7"/>
+    <!-- 顶部：工段（左上） + 能力（右上，仅能力牌） -->
+    <rect data-box="stage" x="40" y="36" width="126.0" height="38" rx="19.0" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/><circle cx="61.5" cy="55.0" r="4.5" fill="#E24A43"/><text data-role="stage-kicker" x="74" y="60.3" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="1">工段</text><text data-role="stage-value" x="111" y="61.7" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="600" fill="#1C1C1E" letter-spacing="0.5">交付</text>
+    
+    <!-- 序号 / 风险值 -->
+    <text data-role="num" x="35" y="216" font-family="'SF Pro Display', 'SF Pro Rounded', 'SF Pro Text', '-apple-system', 'Segoe UI', 'Helvetica Neue', 'Arial', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="154" font-weight="700" letter-spacing="-3" fill="#B5322E">13</text>
+    <!-- 图案区 -->
+    <rect data-box="tile" x="40" y="238" width="550" height="274" rx="34" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.06" stroke-width="1.5"/>
+    <g data-role="art" transform="translate(40 238)">
+      <circle cx="275" cy="137" r="104" fill="#FBE4E3"/>
+  <path d="M275 44 L354 72 V138 C354 190 318 226 275 244 C232 226 196 190 196 138 V72 Z" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M334 64 L316 92 L334 106 L314 124" fill="none" stroke="#1C1C1E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M262 100 L250 84 M282 100 L294 84" stroke="#1C1C1E" stroke-width="6.5" stroke-linecap="round"/>
+  <path d="M242 146 L218 136 M239 164 L213 164 M242 182 L218 192 M302 146 L326 136 M305 164 L331 164 M302 182 L326 192" stroke="#1C1C1E" stroke-width="6.5" stroke-linecap="round"/>
+  <ellipse cx="272" cy="164" rx="31" ry="38" fill="#E24A43" stroke="#1C1C1E" stroke-width="7"/>
+  <path d="M272 128 V200" stroke="#1C1C1E" stroke-width="5.5" stroke-linecap="round"/>
+  <circle cx="272" cy="114" r="15" fill="#1C1C1E"/>
+    </g>
+    <!-- 标题、描述、一句话 -->
+    <text data-role="title" data-maxw="550" x="40" y="580" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="700" fill="#1C1C1E" letter-spacing="0.5">漏洞披露</text>
+    <text data-role="desc" data-maxw="550" x="40" y="622" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22.5" font-weight="400" fill="#6E6E73" letter-spacing="0.2"><tspan x="40" y="622">已量产芯片发现可被利用的安全漏洞，</tspan><tspan x="40" y="656">客户还在等下一批货。</tspan></text>
+    <rect data-box="short" x="40" y="682" width="550" height="50" rx="16" fill="#FBE4E3"/>
+    <rect x="58" y="696.5" width="4.5" height="21" rx="2.25" fill="#E24A43"/>
+    <text data-role="short" data-maxw="470" x="74" y="714.5" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="600" fill="#B5322E" letter-spacing="0.3">量产芯片，漏洞还在。</text>
+    <!-- 分隔线 -->
+    <path d="M40 753 H590" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/>
+    <!-- 权重条：13 个等宽圆角小格，从左起填充前 N 格（0 不填、13 全填） -->
+    <g data-role="weight-bar" data-box="weight-bar" data-weight="13" data-cells="13">
+      <rect data-cell="0" data-filled="1" x="40.00" y="768" width="36.77" height="14" rx="5" fill="#E24A43"/>
+      <rect data-cell="1" data-filled="1" x="82.77" y="768" width="36.77" height="14" rx="5" fill="#E24A43"/>
+      <rect data-cell="2" data-filled="1" x="125.54" y="768" width="36.77" height="14" rx="5" fill="#E24A43"/>
+      <rect data-cell="3" data-filled="1" x="168.31" y="768" width="36.77" height="14" rx="5" fill="#E24A43"/>
+      <rect data-cell="4" data-filled="1" x="211.08" y="768" width="36.77" height="14" rx="5" fill="#E24A43"/>
+      <rect data-cell="5" data-filled="1" x="253.85" y="768" width="36.77" height="14" rx="5" fill="#E24A43"/>
+      <rect data-cell="6" data-filled="1" x="296.62" y="768" width="36.77" height="14" rx="5" fill="#E24A43"/>
+      <rect data-cell="7" data-filled="1" x="339.38" y="768" width="36.77" height="14" rx="5" fill="#E24A43"/>
+      <rect data-cell="8" data-filled="1" x="382.15" y="768" width="36.77" height="14" rx="5" fill="#E24A43"/>
+      <rect data-cell="9" data-filled="1" x="424.92" y="768" width="36.77" height="14" rx="5" fill="#E24A43"/>
+      <rect data-cell="10" data-filled="1" x="467.69" y="768" width="36.77" height="14" rx="5" fill="#E24A43"/>
+      <rect data-cell="11" data-filled="1" x="510.46" y="768" width="36.77" height="14" rx="5" fill="#E24A43"/>
+      <rect data-cell="12" data-filled="1" x="553.23" y="768" width="36.77" height="14" rx="5" fill="#E24A43"/>
+    </g>
+    <!-- 游戏名 -->
+    <text data-role="brand" x="319.5" y="832" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="33" font-weight="700" fill="#1C1C1E" letter-spacing="9">流片前夜</text>
+    <text data-role="brand-sub" x="318.0" y="856" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="6">风险敞口</text>
+  </g>
+  <rect x="0.75" y="0.75" width="628.5" height="878.5" rx="43.25" fill="none" stroke="#1C1C1E" stroke-opacity="0.08" stroke-width="1.5"/>
+</svg></span></button><button class="lib-card" type="button" data-num="-1" data-ability="" data-egg="1" data-title="竢实扬华" aria-label="彩蛋卡 -1 竢实扬华，无处置能力，点开查看"><span class="card-art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="630" height="880" viewBox="0 0 630 880">
+  <defs>
+    <clipPath id="card-clip"><rect x="0" y="0" width="630" height="880" rx="44"/></clipPath>
+  </defs>
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="630" height="880" fill="#F2F2F7"/>
+    <!-- 顶部：工段（左上） + 能力（右上，仅能力牌） -->
+    <rect data-box="stage" x="40" y="36" width="126.0" height="38" rx="19.0" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/><circle cx="61.5" cy="55.0" r="4.5" fill="#1D4E89"/><text data-role="stage-kicker" x="74" y="60.3" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="1">工段</text><text data-role="stage-value" x="111" y="61.7" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="600" fill="#1C1C1E" letter-spacing="0.5">彩蛋</text>
+    
+    <!-- 序号 / 风险值 -->
+    <text data-role="num" x="35" y="216" font-family="'SF Pro Display', 'SF Pro Rounded', 'SF Pro Text', '-apple-system', 'Segoe UI', 'Helvetica Neue', 'Arial', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="154" font-weight="700" letter-spacing="-3" fill="#123563">-1</text>
+    <!-- 图案区 -->
+    <rect data-box="tile" x="40" y="238" width="550" height="274" rx="34" fill="#FFFFFF" stroke="#1C1C1E" stroke-opacity="0.06" stroke-width="1.5"/>
+    <g data-role="art" transform="translate(40 238)">
+      <circle cx="275" cy="137" r="104" fill="#E8EEF8"/>
+  <circle cx="275" cy="137" r="99" fill="none" stroke="#D9A441" stroke-width="3" stroke-opacity="0.9"/>
+  <!-- 圆拱（上端藏在门楣后，露出拱肩） -->
+  <path d="M202 216 V180 A73 73 0 0 1 348 180 V216 Z" fill="#E8EEF8" stroke="#1C1C1E" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M275.0 147.0 L278.4 155.3 L287.4 156.0 L280.6 161.8 L282.6 170.5 L275.0 165.8 L267.4 170.5 L269.4 161.8 L262.6 156.0 L271.6 155.3 Z" fill="#D9A441" stroke="#D9A441" stroke-width="2.5" stroke-linejoin="round"/>
+  <text x="275" y="197" text-anchor="middle" font-family="'SF Pro Display', 'SF Pro Rounded', 'SF Pro Text', '-apple-system', 'Segoe UI', 'Helvetica Neue', 'Arial', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="800" fill="#123563" letter-spacing="1.5" data-role="art-year">1896</text>
+  <!-- 屋顶飞檐 -->
+  <path d="M150 94 C154 68 180 54 212 52 H338 C370 54 396 68 400 94 Z" fill="#1D4E89" stroke="#1C1C1E" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M150 93 C141 92 135 85 134 77 M400 93 C409 92 415 85 416 77" fill="none" stroke="#1C1C1E" stroke-width="7" stroke-linecap="round"/>
+  <path d="M214 61 H336" stroke="#D9A441" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- 屋脊星徽（校徽意象） -->
+  <circle cx="275" cy="64" r="15" fill="#D9A441" stroke="#1C1C1E" stroke-width="5.5"/>
+  <path d="M275.0 56.5 L277.2 61.9 L283.1 62.4 L278.6 66.2 L280.0 71.9 L275.0 68.8 L270.0 71.9 L271.4 66.2 L266.9 62.4 L272.8 61.9 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- 门楣与牌匾 -->
+  <rect x="160" y="92" width="230" height="38" rx="9" fill="#1D4E89" stroke="#1C1C1E" stroke-width="7"/>
+  <rect x="213" y="97" width="124" height="30" rx="8" fill="#D9A441" stroke="#1C1C1E" stroke-width="4.5"/>
+  <text x="275" y="120" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="800" fill="#123563" letter-spacing="1" data-role="art-plaque">竢实扬华</text>
+  <!-- 立柱 -->
+  <rect x="168" y="128" width="34" height="88" rx="8" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="7"/>
+  <rect x="348" y="128" width="34" height="88" rx="8" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="7"/>
+  <rect x="168" y="144" width="34" height="10" rx="4" fill="#D9A441"/>
+  <rect x="348" y="144" width="34" height="10" rx="4" fill="#D9A441"/>
+  <!-- 台阶 -->
+  <rect x="148" y="216" width="254" height="16" rx="8" fill="#D9A441" stroke="#1C1C1E" stroke-width="6.5"/>
+  <rect x="132" y="231" width="286" height="12" rx="6" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="6.5"/>
+  <!-- 星芒点缀 -->
+  <path d="M132.0 105.0 L133.9 114.1 L143.0 116.0 L133.9 117.9 L132.0 127.0 L130.1 117.9 L121.0 116.0 L130.1 114.1 Z" fill="#D9A441" stroke="#D9A441" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M418.0 105.0 L419.9 114.1 L429.0 116.0 L419.9 117.9 L418.0 127.0 L416.1 117.9 L407.0 116.0 L416.1 114.1 Z" fill="#D9A441" stroke="#D9A441" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M162.0 32.0 L163.4 38.6 L170.0 40.0 L163.4 41.4 L162.0 48.0 L160.6 41.4 L154.0 40.0 L160.6 38.6 Z" fill="#D9A441" stroke="#D9A441" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M388.0 32.0 L389.4 38.6 L396.0 40.0 L389.4 41.4 L388.0 48.0 L386.6 41.4 L380.0 40.0 L386.6 38.6 Z" fill="#D9A441" stroke="#D9A441" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="112" cy="154" r="4.5" fill="#D9A441"/>
+  <circle cx="438" cy="154" r="4.5" fill="#D9A441"/>
+    </g>
+    <!-- 标题、描述、一句话 -->
+    <text data-role="title" data-maxw="550" x="40" y="580" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="700" fill="#1C1C1E" letter-spacing="0.5">竢实扬华</text>
+    <text data-role="desc" data-maxw="550" x="40" y="622" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22.5" font-weight="400" fill="#6E6E73" letter-spacing="0.2"><tspan x="40" y="622">1896 年山海关北洋铁路官学堂始创。</tspan><tspan x="40" y="656">彩蛋卡 -1 照常计入手牌和，无处置能力。</tspan></text>
+    <rect data-box="short" x="40" y="682" width="550" height="50" rx="16" fill="#E8EEF8"/>
+    <rect x="58" y="696.5" width="4.5" height="21" rx="2.25" fill="#1D4E89"/>
+    <text data-role="short" data-maxw="470" x="74" y="714.5" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="600" fill="#123563" letter-spacing="0.3">竢实扬华，自强不息。</text>
+    <!-- 分隔线 -->
+    <path d="M40 753 H590" stroke="#1C1C1E" stroke-opacity="0.10" stroke-width="1.4"/>
+    <!-- 权重条：13 个等宽圆角小格，从左起填充前 N 格（0 不填、13 全填） -->
+    <g data-role="weight-bar" data-box="weight-bar" data-weight="-1" data-cells="13">
+      <rect data-cell="0" data-filled="0" x="40.00" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="1" data-filled="0" x="82.77" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="2" data-filled="0" x="125.54" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="3" data-filled="0" x="168.31" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="4" data-filled="0" x="211.08" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="5" data-filled="0" x="253.85" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="6" data-filled="0" x="296.62" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="7" data-filled="0" x="339.38" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="8" data-filled="0" x="382.15" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="9" data-filled="0" x="424.92" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="10" data-filled="0" x="467.69" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="11" data-filled="0" x="510.46" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+      <rect data-cell="12" data-filled="0" x="553.23" y="768" width="36.77" height="14" rx="5" fill="#E3E3E9"/>
+    </g>
+    <!-- 游戏名 -->
+    <text data-role="brand" x="319.5" y="832" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="33" font-weight="700" fill="#1C1C1E" letter-spacing="9">流片前夜</text>
+    <text data-role="brand-sub" x="318.0" y="856" text-anchor="middle" font-family="'PingFang SC', 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#8E8E93" letter-spacing="6">风险敞口</text>
+  </g>
+  <rect x="0.75" y="0.75" width="628.5" height="878.5" rx="43.25" fill="none" stroke="#1C1C1E" stroke-opacity="0.08" stroke-width="1.5"/>
+</svg></span></button></div>
+  </section>
+</main>
+<div class="lightbox" id="cardLightbox" hidden>
+  <div class="lightbox-backdrop" data-close></div>
+  <div class="lightbox-panel" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <button class="lightbox-close" type="button" data-close aria-label="关闭大图">关闭</button>
+    <div class="lightbox-art" id="lightboxArt"></div>
+    <div class="lightbox-info">
+      <h2 id="lightboxTitle"></h2>
+      <dl class="lightbox-meta" id="lightboxMeta"></dl>
+      <div class="lightbox-nav">
+        <button class="btn btn-outline-dark" type="button" id="lightboxPrev">上一张</button>
+        <button class="btn btn-outline-dark" type="button" id="lightboxNext">下一张</button>
+      </div>
+    </div>
+  </div>
+</div>
+<footer class="site-footer"><div class="footer-inner"><p class="footer-brand"><b>流片前夜 · 风险敞口</b><span>v0.2</span></p><p class="fine">集成电路工程伦理桌游 · 设计：雨月云</p></div></footer>
+<script src="assets/js/cards-data.js"></script>
+<script src="assets/js/site-config.js"></script>
+<script src="assets/js/site.js" defer></script>
+<script src="assets/js/cards-gallery.js" defer></script>
+</body>
+</html>

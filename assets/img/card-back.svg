@@ -1,0 +1,67 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 630 880' width='630' height='880' role='img' aria-label='流片前夜 风险敞口 卡背'>
+  <defs>
+    <clipPath id='back-clip'><rect width='630' height='880' rx='44'/></clipPath>
+    <linearGradient id='back-bg' x1='0' y1='0' x2='1' y2='1'>
+      <stop offset='0' stop-color='#252D38'/>
+      <stop offset='0.55' stop-color='#161B23'/>
+      <stop offset='1' stop-color='#0B1016'/>
+    </linearGradient>
+    <radialGradient id='back-glow' cx='48%' cy='40%' r='62%'>
+      <stop offset='0' stop-color='#2C9C85' stop-opacity='.2'/>
+      <stop offset='0.55' stop-color='#2C9C85' stop-opacity='.035'/>
+      <stop offset='1' stop-color='#2C9C85' stop-opacity='0'/>
+    </radialGradient>
+    <linearGradient id='risk-line' x1='0' y1='0' x2='1' y2='1'>
+      <stop offset='0' stop-color='#EBA21B'/>
+      <stop offset='0.55' stop-color='#E85A36'/>
+      <stop offset='1' stop-color='#D74B45'/>
+    </linearGradient>
+    <pattern id='back-grid' width='44' height='44' patternUnits='userSpaceOnUse'>
+      <path d='M44 0H0V44' fill='none' stroke='#FFFFFF' stroke-opacity='.028' stroke-width='1'/>
+      <circle cx='0' cy='0' r='1.1' fill='#FFFFFF' fill-opacity='.09'/>
+    </pattern>
+  </defs>
+  <g clip-path='url(#back-clip)'>
+    <rect width='630' height='880' fill='url(#back-bg)'/>
+    <rect width='630' height='880' fill='url(#back-grid)'/>
+    <rect width='630' height='880' fill='url(#back-glow)'/>
+    <g fill='none' stroke='#F7F7FA' stroke-opacity='.18' stroke-width='2.4' stroke-linecap='round'>
+      <path d='M76 152V76h76'/><path d='M554 76h-76'/><path d='M478 76h76v76'/><path d='M76 728v76h76'/><path d='M554 804h-76'/><path d='M478 804h76v-76'/>
+    </g>
+    <g transform='translate(315 394)'>
+      <g fill='none' stroke='#B8BEC9' stroke-opacity='.44' stroke-width='10' stroke-linecap='round'>
+        <path d='M-242 -112h-38M-242 -56h-38M-242 0h-38M-242 56h-38M-242 112h-38'/>
+        <path d='M242 -112h38M242 -56h38M242 0h38M242 56h38M242 112h38'/>
+        <path d='M-112 -242v-38M-56 -242v-38M0 -242v-38M56 -242v-38M112 -242v-38'/>
+        <path d='M-112 242v38M-56 242v38M0 242v38M56 242v38M112 242v38'/>
+      </g>
+      <rect x='-190' y='-190' width='380' height='380' rx='76' fill='#1C1C1E' fill-opacity='.28' stroke='#F7F7FA' stroke-opacity='.16' stroke-width='2'/>
+      <circle cx='0' cy='0' r='158' fill='#2C9C85' fill-opacity='.10'/>
+      <g>
+        <g transform='translate(-111 10) rotate(-22)'>
+          <rect x='-37' y='-56' width='74' height='112' rx='14' fill='#10151C' stroke='#F7F7FA' stroke-opacity='.72' stroke-width='3'/>
+          <path d='M-14 -30h28M-14 -12h20' stroke='#F7F7FA' stroke-opacity='.25' stroke-width='4' stroke-linecap='round'/>
+        </g>
+        <g transform='translate(-38 0) rotate(-8)'>
+          <rect x='-37' y='-56' width='74' height='112' rx='14' fill='#10151C' stroke='#F7F7FA' stroke-opacity='.8' stroke-width='3'/>
+          <path d='M-14 -30h28M-14 -12h20' stroke='#F7F7FA' stroke-opacity='.25' stroke-width='4' stroke-linecap='round'/>
+        </g>
+        <g transform='translate(38 0) rotate(8)'>
+          <rect x='-37' y='-56' width='74' height='112' rx='14' fill='#10151C' stroke='#F7F7FA' stroke-opacity='.8' stroke-width='3'/>
+          <path d='M-14 -30h28M-14 -12h20' stroke='#F7F7FA' stroke-opacity='.25' stroke-width='4' stroke-linecap='round'/>
+        </g>
+        <g transform='translate(111 10) rotate(22)'>
+          <rect x='-37' y='-56' width='74' height='112' rx='14' fill='#10151C' stroke='#F7F7FA' stroke-opacity='.72' stroke-width='3'/>
+          <path d='M-14 -30h28M-14 -12h20' stroke='#F7F7FA' stroke-opacity='.25' stroke-width='4' stroke-linecap='round'/>
+        </g>
+      </g>
+      <path d='M-148 96 C-70 30 64 -48 154 -98' fill='none' stroke='url(#risk-line)' stroke-width='5' stroke-linecap='round'/>
+      <circle cx='-148' cy='96' r='7' fill='#EBA21B'/>
+      <circle cx='154' cy='-98' r='7' fill='#D74B45'/>
+    </g>
+    <text x='315' y='735' text-anchor='middle' font-family="'PingFang SC','SF Pro Text','Microsoft YaHei','Noto Sans SC',sans-serif" font-size='40' font-weight='700' letter-spacing='8' fill='#F7F7FA'>流片前夜</text>
+    <text x='315' y='783' text-anchor='middle' font-family="'PingFang SC','SF Pro Text','Microsoft YaHei','Noto Sans SC',sans-serif" font-size='16' font-weight='500' letter-spacing='6' fill='#F7F7FA' fill-opacity='.48'>风险敞口</text>
+    <path d='M279 812h72' fill='none' stroke='#E85A36' stroke-width='4' stroke-linecap='round'/>
+  </g>
+  <rect x='1' y='1' width='628' height='878' rx='43' fill='none' stroke='#FFFFFF' stroke-opacity='.08' stroke-width='2'/>
+</svg>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang='zh-CN'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1, viewport-fit=cover'>
+<title>开始游戏 · 流片前夜</title>
+<meta name='description' content='《流片前夜 · 风险敞口》集成电路工程伦理桌游：本机热座、AI 对战与在线/局域网联机房间。'>
+<meta name='theme-color' content='#F2F2F7'>
+<meta name='color-scheme' content='light'>
+<link rel='icon' href='assets/img/app-icon.svg' type='image/svg+xml'>
+<link rel='apple-touch-icon' href='assets/img/app-icon-180.png'>
+<link rel='manifest' href='manifest.webmanifest'>
+<link rel='stylesheet' href='assets/css/site.css'>
+<link rel='stylesheet' href='assets/css/app.css'>
+<link rel='stylesheet' href='assets/css/game.css'>
+</head>
+<body data-page='play'>
+<a class='skip-link' href='#main'>跳到正文</a>
+<header class='site-header'><div class='header-inner'>
+  <a class='brand' href='index.html' aria-label='流片前夜首页'><img class='brand-icon' src='assets/img/app-icon.svg' alt=''><span class='brand-text'><b>流片前夜</b><small>风险敞口</small></span></a>
+  <nav class='site-nav' aria-label='主导航'><a href='index.html' data-nav='home'>首页</a><a href='rules.html' data-nav='rules'>规则</a><a href='cards.html' data-nav='cards'>卡牌</a><a href='play.html' data-nav='play'>游玩</a></nav>
+</div></header>
+<main id='main' class='play-main'>
+  <section class='play-setup'>
+    <div class='page-head'><div class='page-head-copy'><h1>开始游戏</h1><p class='lede'>正在加载试玩内容…</p></div></div>
+  </section>
+</main>
+<footer class='site-footer'><div class='footer-inner'><p class='footer-brand'><b>流片前夜 · 风险敞口</b><span>v0.2</span></p><p class='fine'>集成电路工程伦理桌游 · 设计：雨月云</p></div></footer>
+<div class='modal-root' id='gameModal' hidden>
+  <div class='modal-backdrop'></div>
+  <div class='modal-panel' role='dialog' aria-modal='true' aria-labelledby='gameModalTitle' tabindex='-1'>
+    <button type='button' class='modal-close' id='gameModalClose' aria-label='关闭'>关闭</button>
+    <h2 id='gameModalTitle'></h2>
+    <div class='modal-body' id='gameModalBody'></div>
+    <div class='modal-actions' id='gameModalActions'></div>
+  </div>
+</div>
+<div class='toast' id='toast' role='status' aria-live='polite'></div>
+<noscript><p class='noscript-note'>需要启用 JavaScript 才能使用本机试玩。</p></noscript>
+<script src='assets/js/cards-data.js'></script>
+<script src='assets/js/game-engine.js'></script>
+<script src='assets/js/ai.js'></script>
+<script src='assets/js/net.js'></script>
+<script src='assets/vendor/qrcode.js'></script>
+<script src='assets/vendor/mqtt.min.js'></script>
+<script src='assets/js/game-ui.js'></script>
+<script src='assets/js/site-config.js'></script>
+<script src='assets/js/site.js' defer></script>
+</body>
+</html>

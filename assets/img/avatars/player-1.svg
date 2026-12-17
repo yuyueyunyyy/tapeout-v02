@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="一号位头像：青绿 · 设计">
+  <title>一号位头像：青绿 · 设计</title>
+  <defs>
+    <clipPath id="p1-tile"><rect width="256" height="256" rx="56"/></clipPath>
+    <linearGradient id="p1-bg" x1="30" y1="10" x2="226" y2="246" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#82DDCA"/>
+      <stop offset=".46" stop-color="#31A68F"/>
+      <stop offset="1" stop-color="#147A6A"/>
+    </linearGradient>
+    <radialGradient id="p1-halo" cx=".5" cy=".42" r=".5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".52"/>
+      <stop offset=".6" stop-color="#FFFFFF" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="p1-skin" x1="98" y1="58" x2="160" y2="172" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFD9BE"/>
+      <stop offset=".55" stop-color="#F8C3A0"/>
+      <stop offset="1" stop-color="#E8A984"/>
+    </linearGradient>
+    <linearGradient id="p1-hair" x1="84" y1="42" x2="180" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3E4A68"/>
+      <stop offset=".42" stop-color="#262E44"/>
+      <stop offset="1" stop-color="#171C2B"/>
+    </linearGradient>
+    <linearGradient id="p1-top" x1="128" y1="178" x2="128" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFCF5"/>
+      <stop offset="1" stop-color="#EAE0CC"/>
+    </linearGradient>
+    <linearGradient id="p1-neck" x1="128" y1="150" x2="128" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#DE9E7A"/>
+      <stop offset="1" stop-color="#EFB48F"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#p1-tile)">
+    <rect width="256" height="256" fill="url(#p1-bg)"/>
+    <circle cx="46" cy="32" r="88" fill="#FFFFFF" opacity=".14"/>
+    <circle cx="232" cy="240" r="96" fill="#0B5F53" opacity=".34"/>
+    <g fill="none" stroke="#FFFFFF" stroke-opacity=".13" stroke-width="2">
+      <circle cx="128" cy="118" r="106"/>
+      <circle cx="128" cy="118" r="94"/>
+    </g>
+    <circle cx="128" cy="114" r="104" fill="url(#p1-halo)"/>
+
+    <!-- 身体：奶白针织衫 -->
+    <path d="M22 256 C22 214 54 191 94 183 C106 180 114 187 128 187 C142 187 150 180 162 183 C202 191 234 214 234 256 Z" fill="url(#p1-top)"/>
+    <path d="M22 256 C22 225 38 205 62 194 C46 214 40 234 40 256 Z" fill="#D9CAB0" opacity=".55"/>
+    <path d="M234 256 C234 225 218 205 194 194 C210 214 216 234 216 256 Z" fill="#D9CAB0" opacity=".55"/>
+
+    <!-- 颈部 -->
+    <path d="M111 148 H145 V184 C145 192 137 199 128 199 C119 199 111 192 111 184 Z" fill="url(#p1-neck)"/>
+    <ellipse cx="128" cy="173" rx="23" ry="12" fill="#D08A64" opacity=".66"/>
+
+    <!-- 领口 -->
+    <path d="M97 185 C106 203 150 203 159 185" fill="none" stroke="#2C9C85" stroke-width="10" stroke-linecap="round"/>
+    <path d="M100 187 C110 201 146 201 156 187" fill="none" stroke="#6FD0BB" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+
+    <!-- 后发（波波头） -->
+    <path d="M128 30 C178 30 201 64 199 110 C198 132 203 152 199 172 C197 185 181 192 171 182 C163 174 162 158 161 144 L95 144 C94 158 93 174 85 182 C75 192 59 185 57 172 C53 152 58 132 57 110 C55 64 78 30 128 30 Z" fill="url(#p1-hair)"/>
+
+    <!-- 脸 -->
+    <path d="M128 48 C160 48 181 72 181 106 C181 136 172 156 156 165 C147 170 138 173 128 173 C118 173 109 170 100 165 C84 156 75 136 75 106 C75 72 96 48 128 48 Z" fill="url(#p1-skin)"/>
+    <path d="M100 158 C108 168 118 172 128 172 C138 172 148 168 156 158 C152 168 142 175 128 175 C114 175 104 168 100 158 Z" fill="#DB9976" opacity=".55"/>
+
+    <!-- 腮红 -->
+    <ellipse cx="95" cy="134" rx="10" ry="6" fill="#F08B6B" opacity=".36"/>
+    <ellipse cx="161" cy="134" rx="10" ry="6" fill="#F08B6B" opacity=".36"/>
+
+    <!-- 眉毛 -->
+    <path d="M95 88 C102 83 112 82 120 85" fill="none" stroke="#4A342A" stroke-width="4" stroke-linecap="round"/>
+    <path d="M136 85 C144 82 154 83 161 88" fill="none" stroke="#4A342A" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- 圆框眼镜 -->
+    <circle cx="105" cy="112" r="20.5" fill="#FFFFFF" fill-opacity=".16" stroke="#2B303C" stroke-width="5.2"/>
+    <circle cx="151" cy="112" r="20.5" fill="#FFFFFF" fill-opacity=".16" stroke="#2B303C" stroke-width="5.2"/>
+    <path d="M125.5 111 C127 108.5 129 108.5 130.5 111" fill="none" stroke="#2B303C" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M84.5 108 L74 104" fill="none" stroke="#2B303C" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M171.5 108 L182 104" fill="none" stroke="#2B303C" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M96 104 C98 98 104 94 110 93" fill="none" stroke="#FFFFFF" stroke-opacity=".62" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M142 104 C144 98 150 94 156 93" fill="none" stroke="#FFFFFF" stroke-opacity=".62" stroke-width="3.2" stroke-linecap="round"/>
+
+    <!-- 眼睛 -->
+    <ellipse cx="105" cy="113" rx="4.5" ry="5.3" fill="#2A2420"/>
+    <circle cx="106.8" cy="111.2" r="1.7" fill="#FFFFFF"/>
+    <ellipse cx="151" cy="113" rx="4.5" ry="5.3" fill="#2A2420"/>
+    <circle cx="152.8" cy="111.2" r="1.7" fill="#FFFFFF"/>
+
+    <!-- 鼻子与嘴 -->
+    <path d="M128 121 C130.5 126 132 129 127 131" fill="none" stroke="#C9835F" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M117 141 C122 148 134 148 139 141" fill="none" stroke="#A1523F" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- 前发：侧分刘海 -->
+    <path d="M128 32 C168 32 196 58 197 104 C197 114 194 124 190 132 C188 112 180 96 164 88 C148 80 128 82 110 90 C98 96 90 106 86 120 C80 112 74 106 68 104 C68 66 90 32 128 32 Z" fill="url(#p1-hair)"/>
+    <path d="M84 92 C78 108 78 128 84 142" fill="none" stroke="#1B2130" stroke-width="6" stroke-linecap="round"/>
+    <path d="M96 46 C112 36 140 32 164 40" fill="none" stroke="#66738F" stroke-opacity=".62" stroke-width="5" stroke-linecap="round"/>
+    <path d="M162 52 C174 58 184 68 189 80" fill="none" stroke="#66738F" stroke-opacity=".38" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- 胸前小徽章：版图四格 -->
+    <rect x="168" y="210" width="24" height="24" rx="7" fill="#2C9C85"/>
+    <g fill="#FFF9EE">
+      <rect x="173" y="215" width="6" height="6" rx="1.6"/>
+      <rect x="181" y="215" width="6" height="6" rx="1.6"/>
+      <rect x="173" y="223" width="6" height="6" rx="1.6"/>
+      <rect x="181" y="223" width="6" height="6" rx="1.6"/>
+    </g>
+
+    <!-- 星光 -->
+    <path d="M148 44 l2.2 6.4 6.4 2.2 -6.4 2.2 -2.2 6.4 -2.2 -6.4 -6.4 -2.2 6.4 -2.2 z" fill="#FFF8E6" opacity=".85"/>
+    <path d="M44 60 l1.6 4.6 4.6 1.6 -4.6 1.6 -1.6 4.6 -1.6 -4.6 -4.6 -1.6 4.6 -1.6 z" fill="#FFF8E6" opacity=".72"/>
+    <circle cx="60" cy="44" r="2.4" fill="#FFF8E6" opacity=".8"/>
+
+    <!-- 右上角身份徽记：灵感星芒 -->
+    <g transform="translate(-4 4)">
+      <circle cx="198" cy="58" r="19" fill="#FFFFFF" fill-opacity=".2" stroke="#FFFFFF" stroke-opacity=".52" stroke-width="2.5"/>
+      <path d="M198 45 C199.6 54.4 202.6 57.4 212 59 C202.6 60.6 199.6 63.6 198 73 C196.4 63.6 193.4 60.6 184 59 C193.4 57.4 196.4 54.4 198 45 Z" fill="#FFF8E6"/>
+    </g>
+
+    <!-- 内描边与高光 -->
+    <rect x="1.75" y="1.75" width="252.5" height="252.5" rx="54.5" fill="none" stroke="#FFFFFF" stroke-opacity=".42" stroke-width="3.5"/>
+    <path d="M14 96 C14 50 46 14 96 14" fill="none" stroke="#FFFFFF" stroke-opacity=".26" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>

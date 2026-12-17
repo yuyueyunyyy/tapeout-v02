@@ -1,0 +1,15 @@
+{
+  "name": "流片前夜 · 风险敞口",
+  "short_name": "流片前夜",
+  "description": "集成电路工程伦理桌游",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F2F2F7",
+  "theme_color": "#F2F2F7",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "assets/img/app-icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/img/app-icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

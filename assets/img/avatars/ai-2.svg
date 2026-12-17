@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="智能对手头像：琥珀 · 审计型">
+  <title>智能对手头像：琥珀 · 审计型</title>
+  <defs>
+    <clipPath id="ai2-tile"><rect width="256" height="256" rx="56"/></clipPath>
+    <linearGradient id="ai2-bg" x1="30" y1="10" x2="226" y2="246" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F7C766"/>
+      <stop offset=".44" stop-color="#CC8F24"/>
+      <stop offset="1" stop-color="#7A4808"/>
+    </linearGradient>
+    <radialGradient id="ai2-halo" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FFF1CC" stop-opacity=".46"/>
+      <stop offset=".62" stop-color="#FFF1CC" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#FFF1CC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ai2-pin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset=".48" stop-color="#E7E3D8"/>
+      <stop offset="1" stop-color="#B0AA98"/>
+    </linearGradient>
+    <linearGradient id="ai2-body" x1="84" y1="68" x2="176" y2="184" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4A463F"/>
+      <stop offset=".48" stop-color="#2C2923"/>
+      <stop offset="1" stop-color="#15130F"/>
+    </linearGradient>
+    <linearGradient id="ai2-screen" x1="128" y1="82" x2="128" y2="164" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#221D13"/>
+      <stop offset=".55" stop-color="#12100B"/>
+      <stop offset="1" stop-color="#0B0A07"/>
+    </linearGradient>
+    <radialGradient id="ai2-glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FFE9B8" stop-opacity=".62"/>
+      <stop offset=".6" stop-color="#FFD37E" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#FFD37E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ai2-rim" x1="80" y1="68" x2="180" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFEDC2" stop-opacity=".95"/>
+      <stop offset=".5" stop-color="#FFEDC2" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#FFEDC2" stop-opacity=".12"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#ai2-tile)">
+    <rect width="256" height="256" fill="url(#ai2-bg)"/>
+    <circle cx="44" cy="30" r="88" fill="#FFFFFF" opacity=".14"/>
+    <circle cx="234" cy="242" r="98" fill="#4A2A03" opacity=".42"/>
+    <circle cx="128" cy="124" r="104" fill="url(#ai2-halo)"/>
+
+    <!-- 扫描弧与点阵 -->
+    <circle cx="128" cy="124" r="100" fill="none" stroke="#FFE7B0" stroke-opacity=".2" stroke-width="2.4"/>
+    <g fill="none" stroke="#FFE7B0" stroke-linecap="round">
+      <path d="M34 192 A96 96 0 0 1 52 118" stroke-opacity=".44" stroke-width="3"/>
+      <path d="M48 200 A82 82 0 0 1 62 140" stroke-opacity=".26" stroke-width="2.6"/>
+      <path d="M190 46 A100 100 0 0 1 224 92" stroke-opacity=".32" stroke-width="2.6"/>
+    </g>
+    <g fill="#FFE7B0">
+      <circle cx="34" cy="192" r="4.2" fill-opacity=".85"/>
+      <circle cx="52" cy="118" r="4.2" fill-opacity=".85"/>
+      <circle cx="124" cy="24" r="3.4" fill-opacity=".75"/>
+    </g>
+    <g fill="#FFE7B0" fill-opacity=".48">
+      <circle cx="216" cy="94" r="2.7"/><circle cx="228" cy="94" r="2.7"/>
+      <circle cx="216" cy="106" r="2.7"/><circle cx="228" cy="106" r="2.7"/>
+      <circle cx="216" cy="118" r="2.7"/><circle cx="228" cy="118" r="2.7"/>
+    </g>
+
+    <!-- 左上信号条 -->
+    <g fill="#FFE7B0">
+      <rect x="42" y="52" width="6.5" height="12" rx="3.25" fill-opacity=".75"/>
+      <rect x="52" y="46" width="6.5" height="18" rx="3.25" fill-opacity=".85"/>
+      <rect x="62" y="38" width="6.5" height="26" rx="3.25" fill-opacity=".95"/>
+    </g>
+
+    <!-- 芯片投影 -->
+    <ellipse cx="128" cy="192" rx="78" ry="13" fill="#2A1702" opacity=".38"/>
+
+    <!-- 芯片引脚 -->
+    <g fill="#2A1702" opacity=".28" transform="translate(0 3)">
+      <rect x="46" y="84" width="26" height="16" rx="8"/>
+      <rect x="46" y="112" width="26" height="16" rx="8"/>
+      <rect x="46" y="140" width="26" height="16" rx="8"/>
+      <rect x="184" y="84" width="26" height="16" rx="8"/>
+      <rect x="184" y="112" width="26" height="16" rx="8"/>
+      <rect x="184" y="140" width="26" height="16" rx="8"/>
+      <rect x="92" y="44" width="16" height="26" rx="8"/>
+      <rect x="148" y="44" width="16" height="26" rx="8"/>
+      <rect x="92" y="176" width="16" height="26" rx="8"/>
+      <rect x="148" y="176" width="16" height="26" rx="8"/>
+    </g>
+    <g fill="url(#ai2-pin)">
+      <rect x="46" y="84" width="26" height="16" rx="8"/>
+      <rect x="46" y="112" width="26" height="16" rx="8"/>
+      <rect x="46" y="140" width="26" height="16" rx="8"/>
+      <rect x="184" y="84" width="26" height="16" rx="8"/>
+      <rect x="184" y="112" width="26" height="16" rx="8"/>
+      <rect x="184" y="140" width="26" height="16" rx="8"/>
+      <rect x="92" y="44" width="16" height="26" rx="8"/>
+      <rect x="148" y="44" width="16" height="26" rx="8"/>
+      <rect x="92" y="176" width="16" height="26" rx="8"/>
+      <rect x="148" y="176" width="16" height="26" rx="8"/>
+    </g>
+
+    <!-- 天线 -->
+    <path d="M128 70 V42" fill="none" stroke="#E7E3D8" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="128" cy="36" r="16" fill="#FFE7B0" opacity=".24"/>
+    <circle cx="128" cy="36" r="9" fill="#FFF6DF"/>
+    <circle cx="125" cy="33" r="3" fill="#FFFFFF" opacity=".9"/>
+
+    <!-- 芯片身体 -->
+    <rect x="66" y="64" width="124" height="118" rx="34" fill="url(#ai2-body)"/>
+    <rect x="66" y="64" width="124" height="118" rx="34" fill="none" stroke="url(#ai2-rim)" stroke-width="3"/>
+    <rect x="70" y="68" width="116" height="110" rx="31" fill="none" stroke="#FFFFFF" stroke-opacity=".12" stroke-width="2"/>
+
+    <!-- 面屏 -->
+    <rect x="82" y="80" width="92" height="84" rx="24" fill="url(#ai2-screen)"/>
+    <rect x="82" y="80" width="92" height="84" rx="24" fill="none" stroke="#FFE7B0" stroke-opacity=".36" stroke-width="2"/>
+
+    <!-- 眼部光晕 -->
+    <circle cx="106" cy="122" r="26" fill="url(#ai2-glow)"/>
+    <circle cx="150" cy="122" r="28" fill="url(#ai2-glow)"/>
+
+    <!-- 左眼：警觉圆眼 -->
+    <circle cx="106" cy="122" r="9.4" fill="#FFF8E8"/>
+    <circle cx="103" cy="118.8" r="2.7" fill="#FFFFFF"/>
+    <path d="M95 104 L115 100" fill="none" stroke="#FFE7B0" stroke-width="4.6" stroke-linecap="round"/>
+
+    <!-- 右眼：审计放大镜 -->
+    <circle cx="150" cy="121" r="16.5" fill="#FFE2A6" fill-opacity=".18" stroke="#FFE0A0" stroke-width="5.5"/>
+    <circle cx="150" cy="121" r="6.2" fill="#FFF3D4"/>
+    <circle cx="147.6" cy="118.4" r="2.2" fill="#FFFFFF"/>
+    <path d="M139.5 113.5 C142 108.5 146 105.5 151 104.5" fill="none" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M163 133.5 L176 146.5" fill="none" stroke="#FFD98A" stroke-width="7" stroke-linecap="round"/>
+    <path d="M164.5 132 L175 142.5" fill="none" stroke="#FFF1CC" stroke-opacity=".55" stroke-width="2.2" stroke-linecap="round"/>
+
+    <!-- 状态灯 -->
+    <rect x="111" y="166.5" width="34" height="12" rx="6" fill="#FFE7B0" opacity=".18"/>
+    <rect x="118" y="169.5" width="20" height="6" rx="3" fill="#FFE7B0" opacity=".94"/>
+
+    <!-- 右下放大镜徽章 -->
+    <circle cx="196" cy="192" r="27" fill="#FFE2A6" opacity=".16"/>
+    <circle cx="196" cy="192" r="21" fill="#12110D" stroke="#FFE2A6" stroke-width="3.2"/>
+    <circle cx="196" cy="192" r="17" fill="none" stroke="#FFE2A6" stroke-opacity=".26" stroke-width="1.8"/>
+    <circle cx="193.5" cy="189.5" r="6.4" fill="none" stroke="#FFF6E0" stroke-width="3.2"/>
+    <path d="M198.5 194.5 L205.5 201.5" fill="none" stroke="#FFF6E0" stroke-width="3.8" stroke-linecap="round"/>
+
+    <!-- 内描边与高光 -->
+    <rect x="1.75" y="1.75" width="252.5" height="252.5" rx="54.5" fill="none" stroke="#FFFFFF" stroke-opacity=".42" stroke-width="3.5"/>
+    <path d="M14 96 C14 50 46 14 96 14" fill="none" stroke="#FFFFFF" stroke-opacity=".24" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>
